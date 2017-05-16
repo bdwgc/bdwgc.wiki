@@ -1,4 +1,11 @@
 **libgc** [releases](https://github.com/ivmai/bdwgc/releases) available for downloading (distribution tarballs):
+* [gc6.8.tar.gz](https://github.com/ivmai/bdwgc/files/1005552/gc6.8.tar.gz)
+* [gc-7.2.tar.gz](https://github.com/ivmai/bdwgc/files/1005560/gc-7.2.tar.gz)
+* [gc-7.2b.tar.gz](https://github.com/ivmai/bdwgc/files/1005563/gc-7.2b.tar.gz)
+* [gc-7.2c.tar.gz](https://github.com/ivmai/bdwgc/files/1005567/gc-7.2c.tar.gz)
+* [gc-7.2d.tar.gz](https://github.com/ivmai/bdwgc/files/1005569/gc-7.2d.tar.gz)
+* [gc-7.2e.tar.gz](https://github.com/ivmai/bdwgc/files/1005573/gc-7.2e.tar.gz)
+* [gc-7.2f.tar.gz](https://github.com/ivmai/bdwgc/files/1005578/gc-7.2f.tar.gz)
 * [gc-7.2g.tar.gz](https://github.com/ivmai/bdwgc/files/1005505/gc-7.2g.tar.gz) - recent "legacy" release (rev. G)
 * [gc-7.4.4.tar.gz](https://github.com/ivmai/bdwgc/files/1005519/gc-7.4.4.tar.gz) - recent "stable" release
 * [gc-7.6.0.tar.gz](https://github.com/ivmai/bdwgc/files/1005477/gc-7.6.0.tar.gz) - recent "experimental" release
