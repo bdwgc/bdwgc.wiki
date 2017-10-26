@@ -42,7 +42,8 @@
 * [gc-7.3alpha2.tar.gz](https://github.com/ivmai/bdwgc/files/1005588/gc-7.3alpha2.tar.gz)
 * [gc-7.4.0.tar.gz](https://github.com/ivmai/bdwgc/files/1005602/gc-7.4.0.tar.gz)
 * [gc-7.4.2.tar.gz](https://github.com/ivmai/bdwgc/files/1005610/gc-7.4.2.tar.gz)
-* [gc-7.4.4.tar.gz](https://github.com/ivmai/bdwgc/files/1005519/gc-7.4.4.tar.gz) - recent **stable** release
+* [gc-7.4.4.tar.gz](https://github.com/ivmai/bdwgc/files/1005519/gc-7.4.4.tar.gz)
+* [gc-7.4.6.tar.gz](https://github.com/ivmai/bdwgc/releases/download/v7.4.6/gc-7.4.6.tar.gz) - recent **stable** release
 * [gc-7.6.0.tar.gz](https://github.com/ivmai/bdwgc/files/1005477/gc-7.6.0.tar.gz) - recent experimental/preview release
 
 Legend:
@@ -52,6 +53,15 @@ Legend:
 
 See also Download page of BDWGC site: http://www.hboehm.info/gc/gc_source/
 
+Dependencies:
+* [libatomic_ops](https://github.com/ivmai/libatomic_ops/wiki/Download/)
+
 The archives of the BDWGC/libatomic_ops announcements and technical discussions (Dec 2002 - Apr 2017):
 * [bdwgc-announce](https://github.com/ivmai/bdwgc/files/1037650/bdwgc-announce-mailing-list-archive-2014_02.tar.gz)
 * [bdwgc](https://github.com/ivmai/bdwgc/files/1038163/bdwgc-mailing-list-archive-2017_04.tar.gz)
+
+Useful BDWGC external links:
+* [ABI tracker](https://abi-laboratory.pro/tracker/timeline/bdwgc/)
+* [Downloads counter](http://www.somsubhra.com/github-release-stats/?username=ivmai&repository=bdwgc)
+* [Linux *-devel packages](https://pkgs.org/download/libgc-devel)
+* [RPM resource](https://rpmfind.net/linux/rpm2html/search.php?query=libgc) ([*-devel](https://rpmfind.net/linux/rpm2html/search.php?query=libgc-devel))
