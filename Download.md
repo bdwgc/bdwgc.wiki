@@ -45,8 +45,9 @@
 * [gc-7.4.2.tar.gz](https://github.com/ivmai/bdwgc/files/1005610/gc-7.4.2.tar.gz)
 * [gc-7.4.4.tar.gz](https://github.com/ivmai/bdwgc/files/1005519/gc-7.4.4.tar.gz)
 * [gc-7.4.6.tar.gz](https://github.com/ivmai/bdwgc/releases/download/v7.4.6/gc-7.4.6.tar.gz)
-* [gc-7.4.8.tar.gz](https://github.com/ivmai/bdwgc/releases/download/v7.4.8/gc-7.4.8.tar.gz) - recent **stable** release
-* [gc-7.6.0.tar.gz](https://github.com/ivmai/bdwgc/files/1005477/gc-7.6.0.tar.gz) - recent experimental/preview release
+* [gc-7.4.8.tar.gz](https://github.com/ivmai/bdwgc/releases/download/v7.4.8/gc-7.4.8.tar.gz)
+* [gc-7.6.0.tar.gz](https://github.com/ivmai/bdwgc/files/1005477/gc-7.6.0.tar.gz)
+* [gc-7.6.2.tar.gz](https://github.com/ivmai/bdwgc/releases/download/v7.6.2/gc-7.6.2.tar.gz) - recent **stable** release
 
 Legend:
 * stable release - the one recommended for **use by default**
