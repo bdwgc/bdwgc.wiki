@@ -66,5 +66,6 @@ The archives of the BDWGC/libatomic_ops announcements and technical discussions 
 Useful BDWGC external links:
 * [ABI tracker](https://abi-laboratory.pro/tracker/timeline/bdwgc/)
 * [Downloads counter](http://www.somsubhra.com/github-release-stats/?username=ivmai&repository=bdwgc)
+* [Repology](https://repology.org/metapackage/boehm-gc/packages)
 * [Linux *-devel packages](https://pkgs.org/download/libgc-devel)
 * [RPM resource](https://rpmfind.net/linux/rpm2html/search.php?query=libgc) ([*-devel](https://rpmfind.net/linux/rpm2html/search.php?query=libgc-devel))
