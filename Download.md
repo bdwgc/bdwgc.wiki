@@ -42,7 +42,8 @@
 * [gc-7.2i.tar.gz](https://github.com/ivmai/bdwgc/releases/download/v7.2i/gc-7.2i.tar.gz) - **not** recommended for the downstream package maintainers
 * [gc-7.2j.tar.gz](https://github.com/ivmai/bdwgc/releases/download/v7.2j/gc-7.2j.tar.gz)
 * [gc-7.2k.tar.gz](https://github.com/ivmai/bdwgc/releases/download/v7.2k/gc-7.2k.tar.gz)
-* [gc-7.2l.tar.gz](https://github.com/ivmai/bdwgc/releases/download/v7.2l/gc-7.2l.tar.gz) - recent legacy release (rev. L)
+* [gc-7.2l.tar.gz](https://github.com/ivmai/bdwgc/releases/download/v7.2l/gc-7.2l.tar.gz)
+* [gc-7.2m.tar.gz](https://github.com/ivmai/bdwgc/releases/download/v7.2m/gc-7.2m.tar.gz) - recent legacy release (rev. M)
 * [gc-7.3alpha2.tar.gz](https://github.com/ivmai/bdwgc/files/1005588/gc-7.3alpha2.tar.gz)
 * [gc-7.4.0.tar.gz](https://github.com/ivmai/bdwgc/files/1005602/gc-7.4.0.tar.gz)
 * [gc-7.4.2.tar.gz](https://github.com/ivmai/bdwgc/files/1005610/gc-7.4.2.tar.gz)
