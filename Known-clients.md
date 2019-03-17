@@ -21,4 +21,12 @@ A list (rather outdated) of known users of some variant of this collector:
 * [Macaulay 2](http://www.math.uiuc.edu/Macaulay2), a system to support research in algebraic geometry and commutative algebra
 * The [Vesta](http://www.vestasys.org/) configuration management system
 * [Visual Prolog 6](http://www.visual-prolog.com/)
+* [SWI-Prolog](http://www.swi-prolog.org), a comprehensive Prolog compiler and development environment
 * [Asymptote LaTeX-compatible vector graphics language](http://asymptote.sf.net/)
+* [Unity](https://github.com/Unity-Technologies/), a cross-platform game 3D engine developed by Unity Technologies
+* [Inkscape](https://inkscape.org/), a free and open-source vector graphics editor
+* [Crystal](https://crystal-lang.org), a general-purpose object-oriented programming language
+* [Racket](https://racket-lang.org/), a general-purpose multi-paradigm programming language based on the Scheme dialect of Lisp
+* [Embeddable Common Lisp](http://common-lisp.net/project/ecl) (ECL), a programming language, an implementation of Common Lisp
+* [Guile](https://www.gnu.org/software/guile/) (GNU Ubiquitous Intelligent Language for Extensions), the preferred extension language system for the GNU Project which features an implementation of the programming language Scheme
+* [D](https://dlang.org) (Dlang), an object-oriented imperative multi-paradigm system programming language
