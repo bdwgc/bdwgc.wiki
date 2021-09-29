@@ -30,4 +30,4 @@ A list (rather outdated) of known users of some variant of this collector:
 * [Embeddable Common Lisp](http://common-lisp.net/project/ecl) (ECL), a programming language, an implementation of Common Lisp
 * [Guile](https://www.gnu.org/software/guile/) (GNU Ubiquitous Intelligent Language for Extensions), the preferred extension language system for the GNU Project which features an implementation of the programming language Scheme
 * [D](https://dlang.org) (Dlang), an object-oriented imperative multi-paradigm system programming language
-* [Rust binding of bdwgc](https://github.com/raviqqe/bdwgc-alloc)
+* [bdwgc-alloc](https://github.com/raviqqe/bdwgc-alloc), [libgc](https://github.com/softdevteam/libgc) - Rust binding of bdwgc
