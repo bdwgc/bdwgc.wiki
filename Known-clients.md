@@ -1,5 +1,6 @@
-A list (rather outdated) of known users of some variant of this collector:
+A list (probably outdated) of known users of some variant of this collector:
 * The runtime system for [GCJ](https://gcc.gnu.org/onlinedocs/gcc-4.8.5/gcj/), the static GNU java compiler
+* The [GNU Objective C runtime](http://gcc.gnu.org/onlinedocs/gcc/Objective-C.html)
 * [W3m](http://w3m.sourceforge.net/), a text-based web browser
 * Some versions of the Xerox DocuPrint printer software
 * The [Mozilla](http://www.mozilla.org/) project, as leak detector
@@ -17,7 +18,6 @@ A list (rather outdated) of known users of some variant of this collector:
 * [The Berkeley Harmonia Project](http://www.cs.berkeley.edu/~harmonia/harmonia/index.html)
 * The [Toba](http://www.cs.arizona.edu/projects/sumatra/toba/) Java Virtual Machine to C translator
 * The [Gwydion Dylan compiler](http://www.gwydiondylan.org/)
-* The [GNU Objective C runtime](http://gcc.gnu.org/onlinedocs/gcc/Objective-C.html)
 * [Macaulay 2](http://www.math.uiuc.edu/Macaulay2), a system to support research in algebraic geometry and commutative algebra
 * The [Vesta](http://www.vestasys.org/) configuration management system
 * [Visual Prolog 6](http://www.visual-prolog.com/)
@@ -32,3 +32,12 @@ A list (rather outdated) of known users of some variant of this collector:
 * [D](https://dlang.org) (Dlang), an object-oriented imperative multi-paradigm system programming language
 * [bdwgc-alloc](https://github.com/raviqqe/bdwgc-alloc) - Rust binding of bdwgc
 * [libgc](https://github.com/softdevteam/libgc) - Rust binding of bdwgc
+* [autogen](https://www.gnu.org/software/autogen/) - a tool to simplify the creation and maintenance of programs with large amounts of repetitious text
+* [ELinks](http://elinks.cz) - a full-featured text WWW browser
+* [FLINT](https://www.flintlib.org/) - a C library for doing number theory
+* [Liquid War 6](https://www.gnu.org/software/liquidwar6/) - a multiplayer wargame (actually libgc is used by Guile inside)
+* [Neko](https://nekovm.org/) - VM for a high-level dynamically-typed programming language
+* [Poke](http://www.jemarch.net/poke) - an interactive, extensible editor for binary data
+* [TeX Live](https://www.tug.org/texlive/) - a comprehensive TeX system (actually libgc is used by Asymptote inside)
+* [Zile](http://www.gnu.org/s/zile) - a text editor development kit
+* [Zile-on-Guile](https://github.com/spk121/zile) - a lightweight EMACS clone based on official GNU Zile editor
