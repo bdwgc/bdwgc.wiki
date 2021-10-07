@@ -41,3 +41,10 @@ A list (probably outdated) of known users of some variant of this collector:
 * [TeX Live](https://www.tug.org/texlive/) - a comprehensive TeX system (actually libgc is used by Asymptote inside)
 * [Zile](http://www.gnu.org/s/zile) - a text editor development kit
 * [Zile-on-Guile](https://github.com/spk121/zile) - a lightweight EMACS clone based on official GNU Zile editor
+* [Escargot](https://github.com/Samsung/escargot) - a memory optimized JavaScript engine for mid-range devices
+* [Scala Native](https://github.com/scala-native/scala-native)
+* [V-lang server](https://github.com/vlang/vls)
+* [Nit language](https://nitlanguage.org)
+* [Stencyl game maker](https://linuxhint.com/stencyl-games-coding-linux)
+* [Kaya language](https://kayalang.org/download/compiling/)
+* [Macaulay2](http://www2.macaulay2.com/Macaulay2/) - a software system devoted to supporting research in algebraic geometry and commutative algebra
