@@ -3,8 +3,10 @@ A list (probably outdated) of known users of some variant of this collector:
 * Some versions of the Xerox DocuPrint printer software
 * The MzScheme scheme implementation
 * [Asymptote](http://asymptote.sf.net/) - LaTeX-compatible vector graphics language
+* [autogen](https://www.gnu.org/software/autogen/) - a tool to simplify the creation and maintenance of programs with large amounts of repetitious text
 * [Berkeley Titanium project](http://titanium.cs.berkeley.edu/)
 * [Bigloo Scheme](http://www-sop.inria.fr/mimosa/fp/Bigloo/) by Manuel Serrano and others
+* [bdwgc-alloc](https://github.com/raviqqe/bdwgc-alloc) - Rust binding of bdwgc
 * [Camloo ML compilers](https://github.com/samoht/camloo) by Manuel Serrano and others
 * [Cecil](http://www.cs.washington.edu/research/projects/cecil/www/cecil-home.html) by University of Washington
 * [Crystal](https://crystal-lang.org), a general-purpose object-oriented programming language
@@ -13,6 +15,7 @@ A list (probably outdated) of known users of some variant of this collector:
 * [ELinks](http://elinks.cz) - a full-featured text WWW browser
 * [Embeddable Common Lisp](http://common-lisp.net/project/ecl) (ECL), a programming language, an implementation of Common Lisp
 * [Escargot](https://github.com/Samsung/escargot) - a memory optimized JavaScript engine for mid-range devices
+* [Ferret](https://ferret-lang.org) - a free software lisp implementation designed to be used in real time embedded control systems
 * [FLINT](https://www.flintlib.org/) - a C library for doing number theory
 * [GCJ](https://gcc.gnu.org/onlinedocs/gcc-4.8.5/gcj/) - the static GNU java compiler
 * [GNU Objective C runtime](http://gcc.gnu.org/onlinedocs/gcc/Objective-C.html)
@@ -22,18 +25,24 @@ A list (probably outdated) of known users of some variant of this collector:
 * [Inkscape](https://inkscape.org/), a free and open-source vector graphics editor
 * [Irssi IRC client](http://irssi.org/)
 * [Kaya language](https://kayalang.org/download/compiling/)
+* [libscheme](http://www.cs.indiana.edu/scheme-repository/libscheme-vhll/final.html) by Brent Benson
 * [Liquid War 6](https://www.gnu.org/software/liquidwar6/) - a multiplayer wargame (actually libgc is used by Guile inside)
 * [Macaulay2](http://www2.macaulay2.com/Macaulay2/) - a system to support research in algebraic geometry and commutative algebra
+* [micro-mitten](https://github.com/doctorn/micro-mitten) - a bare-bones Rust-like programming language, stripped down to simplify control-flow structures and the type system
 * [Mono](http://www.mono-project.com) project, an open source implementation of the .NET development framework
 * [Mozilla](http://www.mozilla.org/) project, as leak detector
 * [NAGWare f90 Fortran 90 compiler](http://www.nag.co.uk/nagware/NP/NP_desc.asp)
 * [Neko](https://nekovm.org/) - VM for a high-level dynamically-typed programming language
 * [Nit language](https://nitlanguage.org)
+* [p4c](https://github.com/p4lang/p4c) - P4 language reference compiler
 * [Poke](http://www.jemarch.net/poke) - an interactive, extensible editor for binary data
+* [PyPy](https://www.pypy.org) - A fast compliant alternative implementation of Python (RPython)
 * [Racket](https://racket-lang.org/), a general-purpose multi-paradigm programming language based on the Scheme dialect of Lisp
+* [rust libgc](https://github.com/softdevteam/libgc) - Rust binding of bdwgc
 * [SWI-Prolog](http://www.swi-prolog.org), a comprehensive Prolog compiler and development environment
 * [Sather](http://www1.icsi.berkeley.edu/~sather/) by Berkeley
 * [Scala Native](https://github.com/scala-native/scala-native)
+* [Shed Skin](http://shedskin.github.io) - An experimental Python-to-C++ translator
 * [Stencyl game maker](https://linuxhint.com/stencyl-games-coding-linux)
 * [TeX Live](https://www.tug.org/texlive/) - a comprehensive TeX system (actually libgc is used by Asymptote inside)
 * [Toba](http://www.cs.arizona.edu/projects/sumatra/toba/) Java Virtual Machine to C translator
@@ -44,7 +53,3 @@ A list (probably outdated) of known users of some variant of this collector:
 * [W3m](http://w3m.sourceforge.net/), a text-based web browser
 * [Zile-on-Guile](https://github.com/spk121/zile) - a lightweight EMACS clone based on official GNU Zile editor
 * [Zile](http://www.gnu.org/s/zile) - a text editor development kit
-* [autogen](https://www.gnu.org/software/autogen/) - a tool to simplify the creation and maintenance of programs with large amounts of repetitious text
-* [bdwgc-alloc](https://github.com/raviqqe/bdwgc-alloc) - Rust binding of bdwgc
-* [libgc](https://github.com/softdevteam/libgc) - Rust binding of bdwgc
-* [libscheme](http://www.cs.indiana.edu/scheme-repository/libscheme-vhll/final.html) by Brent Benson
