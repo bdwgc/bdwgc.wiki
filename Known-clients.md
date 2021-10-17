@@ -24,6 +24,7 @@ A list (probably outdated) of known users of some variant of this collector:
 * [Harmonia Project](http://www.cs.berkeley.edu/~harmonia/harmonia/index.html) by Berkeley
 * [Inkscape](https://inkscape.org/), a free and open-source vector graphics editor
 * [Irssi IRC client](http://irssi.org/)
+* [JCGO](https://github.com/ivmai/jcgo) - Java source to C code translator
 * [Kaya language](https://kayalang.org/download/compiling/)
 * [libscheme](http://www.cs.indiana.edu/scheme-repository/libscheme-vhll/final.html) by Brent Benson
 * [Liquid War 6](https://www.gnu.org/software/liquidwar6/) - a multiplayer wargame (actually libgc is used by Guile inside)
