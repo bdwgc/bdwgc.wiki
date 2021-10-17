@@ -33,6 +33,7 @@ A list (probably outdated) of known users of some variant of this collector:
 * [Mono](http://www.mono-project.com) project, an open source implementation of the .NET development framework
 * [Mozilla](http://www.mozilla.org/) project, as leak detector
 * [NAGWare f90 Fortran 90 compiler](http://www.nag.co.uk/nagware/NP/NP_desc.asp)
+* [Nautilus](https://github.com/HExSA-Lab/nautilus) - an example of Aerokernel, a very thin kernel-layer exposed directly to runtime
 * [Neko](https://nekovm.org/) - VM for a high-level dynamically-typed programming language
 * [Nit language](https://nitlanguage.org)
 * [p4c](https://github.com/p4lang/p4c) - P4 language reference compiler
