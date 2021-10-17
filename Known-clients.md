@@ -48,7 +48,7 @@ A list (probably outdated) of known users of some variant of this collector:
 * [TeX Live](https://www.tug.org/texlive/) - a comprehensive TeX system (actually libgc is used by Asymptote inside)
 * [Toba](http://www.cs.arizona.edu/projects/sumatra/toba/) Java Virtual Machine to C translator
 * [Unity](https://github.com/Unity-Technologies/), a cross-platform game 3D engine developed by Unity Technologies
-* [V-lang server](https://github.com/vlang/vls)
+* [V-lang](https://github.com/vlang/v) - Simple, fast, safe, compiled language for developing maintainable software
 * [Vesta](http://www.vestasys.org/) configuration management system
 * [Visual Prolog 6](http://www.visual-prolog.com/)
 * [W3m](http://w3m.sourceforge.net/), a text-based web browser
