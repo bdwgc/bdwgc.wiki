@@ -38,6 +38,7 @@ A list (probably outdated) of known users of some variant of this collector:
 * [Poke](http://www.jemarch.net/poke) - an interactive, extensible editor for binary data
 * [PyPy](https://www.pypy.org) - A fast compliant alternative implementation of Python (RPython)
 * [Racket](https://racket-lang.org/), a general-purpose multi-paradigm programming language based on the Scheme dialect of Lisp
+* [RoboVM](https://github.com/MobiVM/robovm) - Ahead of time compiler for JVM bytecode targeting iOS, Mac OSX and Linux (MobiVM)
 * [rust libgc](https://github.com/softdevteam/libgc) - Rust binding of bdwgc
 * [SWI-Prolog](http://www.swi-prolog.org), a comprehensive Prolog compiler and development environment
 * [Sather](http://www1.icsi.berkeley.edu/~sather/) by Berkeley
