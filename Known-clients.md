@@ -7,6 +7,7 @@ A list (probably outdated) of known users of some variant of this collector:
 * [Berkeley Titanium project](http://titanium.cs.berkeley.edu/)
 * [Bigloo Scheme](http://www-sop.inria.fr/mimosa/fp/Bigloo/) by Manuel Serrano and others
 * [bdwgc-alloc](https://github.com/raviqqe/bdwgc-alloc) - Rust binding of bdwgc
+* [boehmgc-ada](https://github.com/ytomino/boehmgc-ada) - Boehm GC interface library for gcc-Ada (GNAT)
 * [Camloo ML compilers](https://github.com/samoht/camloo) by Manuel Serrano and others
 * [Cecil](http://www.cs.washington.edu/research/projects/cecil/www/cecil-home.html) by University of Washington
 * [Crystal](https://crystal-lang.org), a general-purpose object-oriented programming language
@@ -22,8 +23,10 @@ A list (probably outdated) of known users of some variant of this collector:
 * [Guile](https://www.gnu.org/software/guile/) - the preferred extension language system for the GNU Project
 * [Gwydion Dylan compiler](http://www.gwydiondylan.org/)
 * [Harmonia Project](http://www.cs.berkeley.edu/~harmonia/harmonia/index.html) by Berkeley
+* [hs-boehmgc](https://github.com/MateVM/hs-boehmgc) - Haskell bindings for Boehm GC
 * [Inkscape](https://inkscape.org/), a free and open-source vector graphics editor
 * [Irssi IRC client](http://irssi.org/)
+* [jack](https://github.com/badlogic/jack) - Java to C transpiler
 * [JCGO](https://github.com/ivmai/jcgo) - Java source to C code translator
 * [Kaya language](https://kayalang.org/download/compiling/)
 * [libscheme](http://www.cs.indiana.edu/scheme-repository/libscheme-vhll/final.html) by Brent Benson
