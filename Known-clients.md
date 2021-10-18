@@ -1,4 +1,4 @@
-A list (probably outdated) of known users of some variant of this collector:
+A list of known users of some variant of this collector:
 * Elwood Corporation's Eclipse Common Lisp system, C library, and translator
 * Some versions of the Xerox DocuPrint printer software
 * The MzScheme scheme implementation
@@ -6,7 +6,6 @@ A list (probably outdated) of known users of some variant of this collector:
 * [autogen](https://www.gnu.org/software/autogen/) - a tool to simplify the creation and maintenance of programs with large amounts of repetitious text
 * [Berkeley Titanium project](http://titanium.cs.berkeley.edu/)
 * [Bigloo Scheme](http://www-sop.inria.fr/mimosa/fp/Bigloo/) by Manuel Serrano and others
-* [bdwgc-alloc](https://github.com/raviqqe/bdwgc-alloc) - Rust binding of bdwgc
 * [boehmgc-ada](https://github.com/ytomino/boehmgc-ada) - Boehm GC interface library for gcc-Ada (GNAT)
 * [Camloo ML compilers](https://github.com/samoht/camloo) by Manuel Serrano and others
 * [Cecil](http://www.cs.washington.edu/research/projects/cecil/www/cecil-home.html) by University of Washington
@@ -44,7 +43,7 @@ A list (probably outdated) of known users of some variant of this collector:
 * [PyPy](https://www.pypy.org) - A fast compliant alternative implementation of Python (RPython)
 * [Racket](https://racket-lang.org/), a general-purpose multi-paradigm programming language based on the Scheme dialect of Lisp
 * [RoboVM](https://github.com/MobiVM/robovm) - Ahead of time compiler for JVM bytecode targeting iOS, Mac OSX and Linux (MobiVM)
-* [rust libgc](https://github.com/softdevteam/libgc) - Rust binding of bdwgc
+* Rust binding of bdwgc: [bdwgc-alloc](https://github.com/raviqqe/bdwgc-alloc), [rust libgc](https://github.com/softdevteam/libgc) (more dated works: [playXE boehm-rs](https://github.com/playXE/boehm-rs), [boehm_gc for Rust](https://github.com/swgillespie/boehm_gc_allocator), [huonw boehm-rs](https://github.com/huonw/boehm-rs), [rust Boehm](https://github.com/Inspiravetion/Boehm))
 * [SWI-Prolog](http://www.swi-prolog.org), a comprehensive Prolog compiler and development environment
 * [Sather](http://www1.icsi.berkeley.edu/~sather/) by Berkeley
 * [Scala Native](https://github.com/scala-native/scala-native)
