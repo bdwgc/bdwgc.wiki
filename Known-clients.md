@@ -23,6 +23,7 @@ A list of known users of some variant of this collector:
 * [Gwydion Dylan compiler](http://www.gwydiondylan.org/)
 * [Harmonia Project](http://www.cs.berkeley.edu/~harmonia/harmonia/index.html) by Berkeley
 * [hs-boehmgc](https://github.com/MateVM/hs-boehmgc) - Haskell bindings for Boehm GC
+* [immer](https://github.com/arximboldi/immer) - Postmodern immutable and persistent data structures for C++
 * [Inkscape](https://inkscape.org/), a free and open-source vector graphics editor
 * [Irssi IRC client](http://irssi.org/)
 * [jack](https://github.com/badlogic/jack) - Java to C transpiler
