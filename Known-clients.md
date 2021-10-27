@@ -18,6 +18,7 @@ A list of known users of some variant of this collector:
 * [Ferret](https://ferret-lang.org) - a free software lisp implementation designed to be used in real time embedded control systems
 * [FLINT](https://www.flintlib.org/) - a C library for doing number theory
 * [GCJ](https://gcc.gnu.org/onlinedocs/gcc-4.8.5/gcj/) - the static GNU java compiler
+* [gclua](https://github.com/ianmaclarty/gclua) - A modified Lua interpreter that uses libgc
 * [GNU Objective C runtime](http://gcc.gnu.org/onlinedocs/gcc/Objective-C.html)
 * [Guile](https://www.gnu.org/software/guile/) - the preferred extension language system for the GNU Project
 * [Gwydion Dylan compiler](http://www.gwydiondylan.org/)
