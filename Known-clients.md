@@ -11,6 +11,7 @@ A list of known users of some variant of this collector:
 * [Cecil](http://www.cs.washington.edu/research/projects/cecil/www/cecil-home.html) by University of Washington
 * [Crystal](https://crystal-lang.org), a general-purpose object-oriented programming language
 * [D](https://dlang.org) (Dlang), an object-oriented imperative multi-paradigm system programming language
+* [Delphi API unit for Boehm GC](http://cc.embarcadero.com/Item/21646)
 * [DotGNU Portable.NET project](http://www.gnu.org/projects/dotgnu/), another open source .NET implementation
 * [ELinks](http://elinks.cz) - a full-featured text WWW browser
 * [Embeddable Common Lisp](http://common-lisp.net/project/ecl) (ECL), a programming language, an implementation of Common Lisp
