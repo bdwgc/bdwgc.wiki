@@ -14,6 +14,7 @@ A list of known users of some variant of this collector:
 * [Delphi API unit for Boehm GC](http://cc.embarcadero.com/Item/21646)
 * [DotGNU Portable.NET project](http://www.gnu.org/projects/dotgnu/), another open source .NET implementation
 * [ELinks](http://elinks.cz) - a full-featured text WWW browser
+* [elite-lang](https://github.com/elite-lang/EliteOld) - a Script-oriented compiler
 * [Embeddable Common Lisp](http://common-lisp.net/project/ecl) (ECL), a programming language, an implementation of Common Lisp
 * [Escargot](https://github.com/Samsung/escargot) - a memory optimized JavaScript engine for mid-range devices
 * [Ferret](https://ferret-lang.org) - a free software lisp implementation designed to be used in real time embedded control systems
@@ -21,6 +22,7 @@ A list of known users of some variant of this collector:
 * [GCJ](https://gcc.gnu.org/onlinedocs/gcc-4.8.5/gcj/) - the static GNU java compiler
 * [gclua](https://github.com/ianmaclarty/gclua) - A modified Lua interpreter that uses libgc
 * [GNU Objective C runtime](http://gcc.gnu.org/onlinedocs/gcc/Objective-C.html)
+* [Gobo Eiffel](https://github.com/gobo-eiffel/gobo) - portable Eiffel tools and libraries
 * [Guile](https://www.gnu.org/software/guile/) - the preferred extension language system for the GNU Project
 * [Gwydion Dylan compiler](http://www.gwydiondylan.org/)
 * [Harmonia Project](http://www.cs.berkeley.edu/~harmonia/harmonia/index.html) by Berkeley
