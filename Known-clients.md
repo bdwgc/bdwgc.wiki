@@ -44,6 +44,7 @@ A list of known users of some variant of this collector:
 * [Nautilus](https://github.com/HExSA-Lab/nautilus) - an example of Aerokernel, a very thin kernel-layer exposed directly to runtime
 * [Neko](https://nekovm.org/) - VM for a high-level dynamically-typed programming language
 * [Nit language](https://nitlanguage.org)
+* [OpenModelica](https://github.com/OpenModelica) - an open-source Modelica-based modeling and simulation environment
 * [p4c](https://github.com/p4lang/p4c) - P4 language reference compiler
 * [Poke](http://www.jemarch.net/poke) - an interactive, extensible editor for binary data
 * [PyPy](https://www.pypy.org) - A fast compliant alternative implementation of Python (RPython)
@@ -55,6 +56,7 @@ A list of known users of some variant of this collector:
 * [Scala Native](https://github.com/scala-native/scala-native)
 * [Shed Skin](http://shedskin.github.io) - An experimental Python-to-C++ translator
 * [Stencyl game maker](https://linuxhint.com/stencyl-games-coding-linux)
+* [STklos Scheme](https://github.com/egallesio/STklos) - a free Scheme system compliant with the languages features defined in R7RS
 * [TeX Live](https://www.tug.org/texlive/) - a comprehensive TeX system (actually libgc is used by Asymptote inside)
 * [Toba](http://www.cs.arizona.edu/projects/sumatra/toba/) Java Virtual Machine to C translator
 * [Unity](https://github.com/Unity-Technologies/) / [IL2CPP](https://blog.unity.com/technology/an-introduction-to-ilcpp-internals) - a cross-platform game 3D engine developed by Unity Technologies
