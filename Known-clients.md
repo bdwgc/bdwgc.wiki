@@ -52,7 +52,7 @@ A list of known users of some variant of this collector:
 * [RoboVM](https://github.com/MobiVM/robovm) - Ahead of time compiler for JVM bytecode targeting iOS, Mac OSX and Linux (MobiVM)
 * Rust binding of bdwgc: [bdwgc-alloc](https://github.com/raviqqe/bdwgc-alloc), [rust libgc](https://github.com/softdevteam/libgc) (more dated works: [playXE boehm-rs](https://github.com/playXE/boehm-rs), [boehm_gc for Rust](https://github.com/swgillespie/boehm_gc_allocator), [huonw boehm-rs](https://github.com/huonw/boehm-rs), [rust Boehm](https://github.com/Inspiravetion/Boehm))
 * [SWI-Prolog](http://www.swi-prolog.org), a comprehensive Prolog compiler and development environment
-* [Sather](http://www1.icsi.berkeley.edu/~sather/) by Berkeley
+* [Sather](http://www1.icsi.berkeley.edu/~sather/) - an object oriented language designed to be simple, efficient, safe, flexible and non-proprietary
 * [Scala Native](https://github.com/scala-native/scala-native)
 * [Shed Skin](http://shedskin.github.io) - An experimental Python-to-C++ translator
 * [Stencyl game maker](https://linuxhint.com/stencyl-games-coding-linux)
