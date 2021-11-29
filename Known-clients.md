@@ -64,5 +64,4 @@ A list of known users of some variant of this collector:
 * [Vesta](http://www.vestasys.org/) configuration management system
 * [Visual Prolog 6](http://www.visual-prolog.com/)
 * [W3m](http://w3m.sourceforge.net/), a text-based web browser
-* [Zile-on-Guile](https://github.com/spk121/zile) - a lightweight EMACS clone based on official GNU Zile editor
-* [Zile](http://www.gnu.org/s/zile) - a text editor development kit
+* [Zile](http://www.gnu.org/s/zile), [Zile-on-Guile](https://github.com/spk121/zile) - a text editor development kit
