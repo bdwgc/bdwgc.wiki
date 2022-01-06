@@ -45,6 +45,7 @@ A list of known users of some variant of this collector:
 * [Nautilus](https://github.com/HExSA-Lab/nautilus) - an example of Aerokernel, a very thin kernel-layer exposed directly to runtime
 * [Neko](https://nekovm.org/) - VM for a high-level dynamically-typed programming language
 * [Nit language](https://nitlanguage.org)
+* [Nix](https://github.com/NixOS/nix) - a purely functional package manager
 * [OpenModelica](https://github.com/OpenModelica) - an open-source Modelica-based modeling and simulation environment
 * [p4c](https://github.com/p4lang/p4c) - P4 language reference compiler
 * [Poke](http://www.jemarch.net/poke) - an interactive, extensible editor for binary data
