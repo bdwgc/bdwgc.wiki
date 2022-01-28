@@ -4,10 +4,10 @@ A list of known users of some variant of this collector:
 * The MzScheme scheme implementation
 * [Asymptote](http://asymptote.sf.net/) - LaTeX-compatible vector graphics language
 * [autogen](https://www.gnu.org/software/autogen/) - a tool to simplify the creation and maintenance of programs with large amounts of repetitious text
-* [Berkeley Titanium project](http://titanium.cs.berkeley.edu/)
 * [Bigloo Scheme](http://www-sop.inria.fr/mimosa/fp/Bigloo/) by Manuel Serrano and others
 * [BlitzMax NG](https://github.com/bmx-ng/brl.mod) - a fast cross-platform, open-source, programming language
 * [boehmgc-ada](https://github.com/ytomino/boehmgc-ada) - Boehm GC interface library for gcc-Ada (GNAT)
+* [cacaovm](http://www.cacaojvm.org) - Java VM implementation with JIT
 * [Camloo ML compilers](https://github.com/samoht/camloo) by Manuel Serrano and others
 * [Cecil](http://www.cs.washington.edu/research/projects/cecil/www/cecil-home.html) by University of Washington
 * [Crystal](https://crystal-lang.org), a general-purpose object-oriented programming language
@@ -32,6 +32,7 @@ A list of known users of some variant of this collector:
 * [Inkscape](https://inkscape.org/), a free and open-source vector graphics editor
 * [Irssi IRC client](http://irssi.org/)
 * [jack](https://github.com/badlogic/jack) - Java to C transpiler
+* [Jato VM](https://github.com/jatovm/jato) - Java VM implementation with JIT for x86
 * [JCGO](https://github.com/ivmai/jcgo) - Java source to C code translator
 * [Kaya language](https://kayalang.org/download/compiling/)
 * [libscheme](http://www.cs.indiana.edu/scheme-repository/libscheme-vhll/final.html) by Brent Benson
@@ -39,6 +40,7 @@ A list of known users of some variant of this collector:
 * [Macaulay2](http://www2.macaulay2.com/Macaulay2/) - a system to support research in algebraic geometry and commutative algebra
 * [MCP](http://managedcpp.sourceforge.net) - Managed C++ GC on top of BDWGC
 * [Mercury](https://github.com/Mercury-Language/mercury) - The Mercury logic programming system
+* [micro-libgcj](http://ulibgcj.sourceforge.net) - a lightweight version of the GCJ
 * [micro-mitten](https://github.com/doctorn/micro-mitten) - a bare-bones Rust-like programming language, stripped down to simplify control-flow structures and the type system
 * [Mono](http://www.mono-project.com) project, an open source implementation of the .NET development framework
 * [Mozilla](http://www.mozilla.org/) project, as leak detector
@@ -61,6 +63,7 @@ A list of known users of some variant of this collector:
 * [Stencyl game maker](https://linuxhint.com/stencyl-games-coding-linux)
 * [STklos Scheme](https://github.com/egallesio/STklos) - a free Scheme system compliant with the languages features defined in R7RS
 * [TeX Live](https://www.tug.org/texlive/) - a comprehensive TeX system (actually libgc is used by Asymptote inside)
+* [Titanium](http://titanium.cs.berkeley.edu) - a Berkeley research parallel Java 1.4 superset to C translator
 * [Toba](http://www.cs.arizona.edu/projects/sumatra/toba/) Java Virtual Machine to C translator
 * [Unity](https://github.com/Unity-Technologies/) / [IL2CPP](https://blog.unity.com/technology/an-introduction-to-ilcpp-internals) - a cross-platform game 3D engine developed by Unity Technologies ([list of games](https://en.wikipedia.org/wiki/List_of_Unity_games))
 * [V-lang](https://github.com/vlang/v) - Simple, fast, safe, compiled language for developing maintainable software
