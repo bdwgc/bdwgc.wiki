@@ -1,7 +1,4 @@
 A list of known users of some variant of this collector:
-* Elwood Corporation's Eclipse Common Lisp system, C library, and translator
-* Some versions of the Xerox DocuPrint printer software
-* The MzScheme scheme implementation
 * [Asymptote](http://asymptote.sf.net/) - LaTeX-compatible vector graphics language
 * [autogen](https://www.gnu.org/software/autogen/) - a tool to simplify the creation and maintenance of programs with large amounts of repetitious text
 * [Bigloo Scheme](http://www-sop.inria.fr/mimosa/fp/Bigloo/) by Manuel Serrano and others
@@ -14,6 +11,7 @@ A list of known users of some variant of this collector:
 * [D](https://dlang.org) (Dlang), an object-oriented imperative multi-paradigm system programming language
 * [Delphi API unit for Boehm GC](http://cc.embarcadero.com/Item/21646)
 * [DotGNU Portable.NET project](http://www.gnu.org/projects/dotgnu/), another open source .NET implementation
+* [Eclipse Common Lisp](https://github.com/blakemcbride/eclipse-lisp) - Elwood Corporation's Lisp system, C library, and translator
 * [ELinks](http://elinks.cz) - a full-featured text WWW browser
 * [elite-lang](https://github.com/elite-lang/EliteOld) - a Script-oriented compiler
 * [Embeddable Common Lisp](http://common-lisp.net/project/ecl) (ECL), a programming language, an implementation of Common Lisp
@@ -44,6 +42,7 @@ A list of known users of some variant of this collector:
 * [micro-mitten](https://github.com/doctorn/micro-mitten) - a bare-bones Rust-like programming language, stripped down to simplify control-flow structures and the type system
 * [Mono](http://www.mono-project.com) project, an open source implementation of the .NET development framework
 * [Mozilla](http://www.mozilla.org/) project, as leak detector
+* [MzScheme](https://www.informatik.uni-kiel.de/~scheme/doc/mzscheme/node190.htm) scheme implementation
 * [NAGWare f90 Fortran 90 compiler](http://www.nag.co.uk/nagware/NP/NP_desc.asp)
 * [Nautilus](https://github.com/HExSA-Lab/nautilus) - an example of Aerokernel, a very thin kernel-layer exposed directly to runtime
 * [Neko](https://nekovm.org/) - VM for a high-level dynamically-typed programming language
@@ -70,4 +69,5 @@ A list of known users of some variant of this collector:
 * [Vesta](http://www.vestasys.org/) configuration management system
 * [Visual Prolog 6](http://www.visual-prolog.com/)
 * [W3m](http://w3m.sourceforge.net/), a text-based web browser
+* Xerox DocuPrint printer software (some versions)
 * [Zile](http://www.gnu.org/s/zile), [Zile-on-Guile](https://github.com/spk121/zile) - a text editor development kit
