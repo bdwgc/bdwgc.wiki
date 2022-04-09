@@ -36,6 +36,7 @@ A list of known users of some variant of this collector:
 * [libscheme](http://www.cs.indiana.edu/scheme-repository/libscheme-vhll/final.html) by Brent Benson
 * [Liquid War 6](https://www.gnu.org/software/liquidwar6/) - a multiplayer wargame (actually libgc is used by Guile inside)
 * [Macaulay2](http://www2.macaulay2.com/Macaulay2/) - a system to support research in algebraic geometry and commutative algebra
+* [madlib](https://github.com/madlib-lang/madlib) - Madlib language compiler
 * [MCP](http://managedcpp.sourceforge.net) - Managed C++ GC on top of BDWGC
 * [Mercury](https://github.com/Mercury-Language/mercury) - The Mercury logic programming system
 * [micro-libgcj](http://ulibgcj.sourceforge.net) - a lightweight version of the GCJ
