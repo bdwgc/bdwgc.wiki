@@ -7,6 +7,7 @@ A list of known users of some variant of this collector:
 * [cacaovm](http://www.cacaojvm.org) - Java VM implementation with JIT
 * [Camloo ML compilers](https://github.com/samoht/camloo) by Manuel Serrano and others
 * [Cecil](http://www.cs.washington.edu/research/projects/cecil/www/cecil-home.html) by University of Washington
+* [clasp](https://github.com/clasp-developers/clasp) - clasp Common Lisp environment
 * [Crystal](https://crystal-lang.org), a general-purpose object-oriented programming language
 * [D](https://dlang.org) (Dlang), an object-oriented imperative multi-paradigm system programming language
 * [Delphi API unit for Boehm GC](http://cc.embarcadero.com/Item/21646)
