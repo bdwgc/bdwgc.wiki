@@ -20,7 +20,7 @@ A list of known users of some variant of this collector:
 * [Ferret](https://ferret-lang.org) - a free software lisp implementation designed to be used in real time embedded control systems
 * [FLINT](https://www.flintlib.org/) - a C library for doing number theory
 * [GCJ](https://gcc.gnu.org/onlinedocs/gcc-4.8.5/gcj/) - the static GNU java compiler
-* [gclua](https://github.com/ianmaclarty/gclua) - A modified Lua interpreter that uses libgc
+* [gclua](https://github.com/ianmaclarty/gclua) - a modified Lua interpreter that uses libgc
 * [GNU Objective C runtime](http://gcc.gnu.org/onlinedocs/gcc/Objective-C.html)
 * [Gobo Eiffel](https://github.com/gobo-eiffel/gobo) - portable Eiffel tools and libraries
 * [Guile](https://www.gnu.org/software/guile/) - the preferred extension language system for the GNU Project
@@ -28,8 +28,8 @@ A list of known users of some variant of this collector:
 * [Harmonia Project](http://www.cs.berkeley.edu/~harmonia/harmonia/index.html) by Berkeley
 * [hs-boehmgc](https://github.com/MateVM/hs-boehmgc) - Haskell bindings for Boehm GC
 * [immer](https://github.com/arximboldi/immer) - Postmodern immutable and persistent data structures for C++
-* [Inkscape](https://inkscape.org/), a free and open-source vector graphics editor
-* [Irssi IRC client](http://irssi.org/)
+* [Inkscape](https://inkscape.org/) - a free and open-source vector graphics editor
+* [Irssi](http://irssi.org/) - IRC client
 * [jack](https://github.com/badlogic/jack) - Java to C transpiler
 * [Jato VM](https://github.com/jatovm/jato) - Java VM implementation with JIT for x86
 * [JCGO](https://github.com/ivmai/jcgo) - Java source to C code translator
@@ -39,13 +39,13 @@ A list of known users of some variant of this collector:
 * [Macaulay2](http://www2.macaulay2.com/Macaulay2/) - a system to support research in algebraic geometry and commutative algebra
 * [madlib](https://github.com/madlib-lang/madlib) - Madlib language compiler
 * [MCP](http://managedcpp.sourceforge.net) - Managed C++ GC on top of BDWGC
-* [Mercury](https://github.com/Mercury-Language/mercury) - The Mercury logic programming system
+* [Mercury](https://github.com/Mercury-Language/mercury) - the Mercury logic programming system
 * [micro-libgcj](http://ulibgcj.sourceforge.net) - a lightweight version of the GCJ
 * [micro-mitten](https://github.com/doctorn/micro-mitten) - a bare-bones Rust-like programming language, stripped down to simplify control-flow structures and the type system
-* [Mono](http://www.mono-project.com) project, an open source implementation of the .NET development framework
-* [Mozilla](http://www.mozilla.org/) project, as leak detector
+* [Mono](http://www.mono-project.com) - an open source implementation of the .NET development framework
+* [Mozilla](http://www.mozilla.org/) - browser (uses bdwgc as a leak detector)
 * [MzScheme](https://www.informatik.uni-kiel.de/~scheme/doc/mzscheme/node190.htm) scheme implementation
-* [NAGWare f90 Fortran 90 compiler](http://www.nag.co.uk/nagware/NP/NP_desc.asp)
+* [NAGWare f90](http://www.nag.co.uk/nagware/NP/NP_desc.asp) - Fortran 90 compiler
 * [Nautilus](https://github.com/HExSA-Lab/nautilus) - an example of Aerokernel, a very thin kernel-layer exposed directly to runtime
 * [Neko](https://nekovm.org/) - VM for a high-level dynamically-typed programming language
 * [Nit language](https://nitlanguage.org)
@@ -53,23 +53,23 @@ A list of known users of some variant of this collector:
 * [OpenModelica](https://github.com/OpenModelica) - an open-source Modelica-based modeling and simulation environment
 * [p4c](https://github.com/p4lang/p4c) - P4 language reference compiler
 * [Poke](http://www.jemarch.net/poke) - an interactive, extensible editor for binary data
-* [PyPy](https://www.pypy.org) - A fast compliant alternative implementation of Python (RPython)
-* [Racket](https://racket-lang.org/), a general-purpose multi-paradigm programming language based on the Scheme dialect of Lisp
-* [RoboVM](https://github.com/MobiVM/robovm) - Ahead of time compiler for JVM bytecode targeting iOS, Mac OSX and Linux (MobiVM)
+* [PyPy](https://www.pypy.org) - a fast compliant alternative implementation of Python (RPython)
+* [Racket](https://racket-lang.org/) - a general-purpose multi-paradigm programming language based on the Scheme dialect of Lisp
+* [RoboVM](https://github.com/MobiVM/robovm) - ahead of time compiler for JVM bytecode targeting iOS, Mac OSX and Linux (MobiVM)
 * Rust binding of bdwgc: [bdwgc-alloc](https://github.com/raviqqe/bdwgc-alloc), [rust libgc](https://github.com/softdevteam/libgc) (more dated works: [playXE boehm-rs](https://github.com/playXE/boehm-rs), [boehm_gc for Rust](https://github.com/swgillespie/boehm_gc_allocator), [huonw boehm-rs](https://github.com/huonw/boehm-rs), [rust Boehm](https://github.com/Inspiravetion/Boehm))
-* [SWI-Prolog](http://www.swi-prolog.org), a comprehensive Prolog compiler and development environment
+* [SWI-Prolog](http://www.swi-prolog.org) - a comprehensive Prolog compiler and development environment
 * [Sather](http://www1.icsi.berkeley.edu/~sather/) - an object oriented language designed to be simple, efficient, safe, flexible and non-proprietary
 * [Scala Native](https://github.com/scala-native/scala-native)
-* [Shed Skin](http://shedskin.github.io) - An experimental Python-to-C++ translator
+* [Shed Skin](http://shedskin.github.io) - an experimental Python-to-C++ translator
 * [Stencyl game maker](https://linuxhint.com/stencyl-games-coding-linux)
 * [STklos Scheme](https://github.com/egallesio/STklos) - a free Scheme system compliant with the languages features defined in R7RS
 * [TeX Live](https://www.tug.org/texlive/) - a comprehensive TeX system (actually libgc is used by Asymptote inside)
 * [Titanium](http://titanium.cs.berkeley.edu) - a Berkeley research parallel Java 1.4 superset to C translator
-* [Toba](http://www.cs.arizona.edu/projects/sumatra/toba/) Java Virtual Machine to C translator
+* [Toba](http://www.cs.arizona.edu/projects/sumatra/toba/) - a Java Virtual Machine to C translator
 * [Unity](https://github.com/Unity-Technologies/) / [IL2CPP](https://blog.unity.com/technology/an-introduction-to-ilcpp-internals) - a cross-platform game 3D engine developed by Unity Technologies ([list of games](https://en.wikipedia.org/wiki/List_of_Unity_games))
 * [V-lang](https://github.com/vlang/v) - Simple, fast, safe, compiled language for developing maintainable software
 * [Vesta](http://www.vestasys.org/) configuration management system
 * [Visual Prolog 6](http://www.visual-prolog.com/)
-* [W3m](http://w3m.sourceforge.net/), a text-based web browser
+* [W3m](http://w3m.sourceforge.net/) - a text-based web browser
 * Xerox DocuPrint printer software (some versions)
 * [Zile](http://www.gnu.org/s/zile), [Zile-on-Guile](https://github.com/spk121/zile) - a text editor development kit
