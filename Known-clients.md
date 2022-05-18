@@ -42,7 +42,7 @@ A list of known users of some variant of this collector:
 * [Mercury](https://github.com/Mercury-Language/mercury) - the Mercury logic programming system
 * [micro-libgcj](http://ulibgcj.sourceforge.net) - a lightweight version of the GCJ
 * [micro-mitten](https://github.com/doctorn/micro-mitten) - a bare-bones Rust-like programming language, stripped down to simplify control-flow structures and the type system
-* [Mono](http://www.mono-project.com) - an open source implementation of the .NET development framework
+* [Mono](http://www.mono-project.com) - an open source implementation of the .NET development framework (uses SGen now: https://www.mono-project.com/docs/advanced/garbage-collector/sgen/)
 * [Mozilla](http://www.mozilla.org/) - browser (uses bdwgc as a leak detector)
 * [MzScheme](https://www.informatik.uni-kiel.de/~scheme/doc/mzscheme/node190.htm) scheme implementation
 * [NAGWare f90](http://www.nag.co.uk/nagware/NP/NP_desc.asp) - Fortran 90 compiler
