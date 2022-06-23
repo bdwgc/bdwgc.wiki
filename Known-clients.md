@@ -35,6 +35,7 @@ A list of known users of some variant of this collector:
 * [JCGO](https://github.com/ivmai/jcgo) - Java source to C code translator
 * [Kaya language](https://kayalang.org/download/compiling/)
 * [libscheme](http://www.cs.indiana.edu/scheme-repository/libscheme-vhll/final.html) by Brent Benson
+* [LilyPond](https://lilypond.org/) - a music engraving program
 * [Liquid War 6](https://www.gnu.org/software/liquidwar6/) - a multiplayer wargame (actually libgc is used by Guile inside)
 * [Macaulay2](http://www2.macaulay2.com/Macaulay2/) - a system to support research in algebraic geometry and commutative algebra
 * [madlib](https://github.com/madlib-lang/madlib) - Madlib language compiler
