@@ -19,7 +19,7 @@ A list of known users of some variant of this collector:
 * [Escargot](https://github.com/Samsung/escargot) - a memory optimized JavaScript engine for mid-range devices
 * [Ferret](https://ferret-lang.org) - a free software lisp implementation designed to be used in real time embedded control systems
 * [FLINT](https://www.flintlib.org/) - a C library for doing number theory
-* [GCJ](https://gcc.gnu.org/onlinedocs/gcc-4.8.5/gcj/) - the static GNU java compiler
+* [GCJ](https://gcc.gnu.org/onlinedocs/gcc-4.8.5/gcj/) - the static GNU Compiler for Java (here is an attempt to [integrate GCJ](https://github.com/Zopolis4/gcj) back into gcc)
 * [gclua](https://github.com/ianmaclarty/gclua) - a modified Lua interpreter that uses libgc
 * [GNU Objective C runtime](http://gcc.gnu.org/onlinedocs/gcc/Objective-C.html)
 * [Gobo Eiffel](https://github.com/gobo-eiffel/gobo) - portable Eiffel tools and libraries
