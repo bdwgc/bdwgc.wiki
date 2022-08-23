@@ -9,6 +9,7 @@ A list of known users of some variant of this collector:
 * [Cecil](http://www.cs.washington.edu/research/projects/cecil/www/cecil-home.html) by University of Washington
 * [clasp](https://github.com/clasp-developers/clasp) - clasp Common Lisp environment
 * [Crystal](https://crystal-lang.org), a general-purpose object-oriented programming language
+* [cyclone](https://github.com/mingodad/cyclone) - Cyclone language compiler
 * [D](https://dlang.org) (Dlang), an object-oriented imperative multi-paradigm system programming language
 * [Delphi API unit for Boehm GC](http://cc.embarcadero.com/Item/21646)
 * [DotGNU Portable.NET project](http://www.gnu.org/projects/dotgnu/), another open source .NET implementation
@@ -53,6 +54,7 @@ A list of known users of some variant of this collector:
 * [Nix](https://github.com/NixOS/nix) - a purely functional package manager
 * [OpenModelica](https://github.com/OpenModelica) - an open-source Modelica-based modeling and simulation environment
 * [p4c](https://github.com/p4lang/p4c) - P4 language reference compiler
+* [pclu](https://github.com/npe9/pclu) - the portable CLU compiler
 * [PluotSorbet](https://github.com/mozilla/pluotsorbet) - a J2ME-compatible virtual machine written in JavaScript
 * [Poke](http://www.jemarch.net/poke) - an interactive, extensible editor for binary data
 * [PyPy](https://www.pypy.org) - a fast compliant alternative implementation of Python (RPython)
