@@ -47,6 +47,7 @@ A list of known users of some variant of this collector:
 * [micro-mitten](https://github.com/doctorn/micro-mitten) - a bare-bones Rust-like programming language, stripped down to simplify control-flow structures and the type system
 * [Mono](http://www.mono-project.com) - an open source implementation of the .NET development framework (uses [SGen](https://www.mono-project.com/docs/advanced/garbage-collector/sgen/) now)
 * [Mozilla](http://www.mozilla.org/) - browser (uses bdwgc as a leak detector)
+* [msa](http://www.bioconductor.org/packages/devel/bioc/html/msa.html) - an R package for Multiple Sequence Alignment
 * [MzScheme](https://www.informatik.uni-kiel.de/~scheme/doc/mzscheme/node190.htm) scheme implementation
 * [NAGWare f90](http://www.nag.co.uk/nagware/NP/NP_desc.asp) - Fortran 90 compiler
 * [Nautilus](https://github.com/HExSA-Lab/nautilus) - an example of Aerokernel, a very thin kernel-layer exposed directly to runtime
