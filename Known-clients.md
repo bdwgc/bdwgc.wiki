@@ -37,6 +37,7 @@ A list of known users of some variant of this collector:
 * [Irssi](http://irssi.org/) - IRC client
 * [jack](https://github.com/badlogic/jack) - Java to C transpiler
 * [Jato VM](https://github.com/jatovm/jato) - Java VM implementation with JIT for x86
+* [Java-Lite Compiler](https://github.com/lilykriopelle/compiler) - a compiler for a simple object oriented language whose features mirror those of Java
 * [JCGO](https://github.com/ivmai/jcgo) - Java source to C code translator
 * [Kaya language](https://kayalang.org/download/compiling/)
 * [libscheme](http://www.cs.indiana.edu/scheme-repository/libscheme-vhll/final.html) by Brent Benson
