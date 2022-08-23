@@ -12,7 +12,8 @@ A list of known users of some variant of this collector:
 * [cyclone](https://github.com/mingodad/cyclone) - Cyclone language compiler
 * [D](https://dlang.org) (Dlang), an object-oriented imperative multi-paradigm system programming language
 * [Delphi API unit for Boehm GC](http://cc.embarcadero.com/Item/21646)
-* [DotGNU Portable.NET project](http://www.gnu.org/projects/dotgnu/), another open source .NET implementation
+* [DotGNU Portable.NET project](http://www.gnu.org/projects/dotgnu/), another open source .NET implementation'
+* [dragon](https://github.com/bjhua/dragon) - a simple SSA-based compiler
 * [Eclipse Common Lisp](https://github.com/blakemcbride/eclipse-lisp) - Elwood Corporation's Lisp system, C library, and translator
 * [ELinks](http://elinks.cz) - a full-featured text WWW browser
 * [elite-lang](https://github.com/elite-lang/EliteOld) - a Script-oriented compiler
