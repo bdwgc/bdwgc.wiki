@@ -82,5 +82,6 @@ A list of known users of some variant of this collector:
 * [Vesta](http://www.vestasys.org/) configuration management system
 * [Visual Prolog 6](http://www.visual-prolog.com/)
 * [W3m](http://w3m.sourceforge.net/) - a text-based web browser
+* [X10](https://github.com/x10-lang/x10) - core implementation of X10 programming language
 * Xerox DocuPrint printer software (some versions)
 * [Zile](http://www.gnu.org/s/zile), [Zile-on-Guile](https://github.com/spk121/zile) - a text editor development kit
