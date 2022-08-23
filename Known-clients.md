@@ -30,6 +30,7 @@ A list of known users of some variant of this collector:
 * [hs-boehmgc](https://github.com/MateVM/hs-boehmgc) - Haskell bindings for Boehm GC
 * [immer](https://github.com/arximboldi/immer) - Postmodern immutable and persistent data structures for C++
 * [Inkscape](https://inkscape.org/) - a free and open-source vector graphics editor
+* [Ironclad C++](https://github.com/crdelozier/ironclad) - a library-augmented type-safe subset of C++
 * [Irssi](http://irssi.org/) - IRC client
 * [jack](https://github.com/badlogic/jack) - Java to C transpiler
 * [Jato VM](https://github.com/jatovm/jato) - Java VM implementation with JIT for x86
