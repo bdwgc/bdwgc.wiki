@@ -22,6 +22,7 @@ A list of known users of some variant of this collector:
 * [Ferret](https://ferret-lang.org) - a free software lisp implementation designed to be used in real time embedded control systems
 * [FLINT](https://www.flintlib.org/) - a C library for doing number theory
 * [Fork-Lang](https://github.com/henfredemars/Fork-Lang) - the Fork programming language compiler and runtime
+* [GAP](https://github.com/gap-system/gap) - a system for computational discrete algebra
 * [GCJ](https://gcc.gnu.org/onlinedocs/gcc-4.8.5/gcj/) - the static GNU Compiler for Java (here is an attempt to [integrate GCJ](https://github.com/Zopolis4/gcj) back into gcc)
 * [gclua](https://github.com/ianmaclarty/gclua) - a modified Lua interpreter that uses libgc
 * [GNU Objective C runtime](http://gcc.gnu.org/onlinedocs/gcc/Objective-C.html)
