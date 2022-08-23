@@ -52,6 +52,7 @@ A list of known users of some variant of this collector:
 * [Neko](https://nekovm.org/) - VM for a high-level dynamically-typed programming language
 * [Nit language](https://nitlanguage.org)
 * [Nix](https://github.com/NixOS/nix) - a purely functional package manager
+* [ooc](https://github.com/ooc-lang/rock) - self-hosted ooc compiler that generates c99
 * [OpenModelica](https://github.com/OpenModelica) - an open-source Modelica-based modeling and simulation environment
 * [p4c](https://github.com/p4lang/p4c) - P4 language reference compiler
 * [pclu](https://github.com/npe9/pclu) - the portable CLU compiler
