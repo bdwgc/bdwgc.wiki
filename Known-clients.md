@@ -70,6 +70,7 @@ A list of known users of some variant of this collector:
 * [Scala Native](https://github.com/scala-native/scala-native)
 * [Shed Skin](http://shedskin.github.io) - an experimental Python-to-C++ translator
 * [SJS](https://github.com/Samsung/SJS) - a static ahead of time compiler for a subset of JavaScript
+* [STELLA](https://www.isi.edu/isd/LOOM/Stella/) - a Lisp-style symbolic programming language
 * [Stencyl game maker](https://linuxhint.com/stencyl-games-coding-linux)
 * [STklos Scheme](https://github.com/egallesio/STklos) - a free Scheme system compliant with the languages features defined in R7RS
 * [TeX Live](https://www.tug.org/texlive/) - a comprehensive TeX system (actually libgc is used by Asymptote inside)
