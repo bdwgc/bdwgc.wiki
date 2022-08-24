@@ -1,7 +1,6 @@
 A list of known users of some variant of this collector:
 * [Asymptote](http://asymptote.sf.net/) - LaTeX-compatible vector graphics language
 * [autogen](https://www.gnu.org/software/autogen/) - a tool to simplify the creation and maintenance of programs with large amounts of repetitious text
-* [BearLang](https://github.com/GwenNelson/BearLang) - a lisp-like language
 * [Bigloo Scheme](http://www-sop.inria.fr/mimosa/fp/Bigloo/) by Manuel Serrano and others
 * [BlitzMax NG](https://github.com/bmx-ng/brl.mod) - a fast cross-platform, open-source, programming language
 * [boehmgc-ada](https://github.com/ytomino/boehmgc-ada) - Boehm GC interface library for gcc-Ada (GNAT)
@@ -14,7 +13,6 @@ A list of known users of some variant of this collector:
 * [D](https://dlang.org) (Dlang), an object-oriented imperative multi-paradigm system programming language
 * [Delphi API unit for Boehm GC](http://cc.embarcadero.com/Item/21646)
 * [DotGNU Portable.NET project](http://www.gnu.org/projects/dotgnu/), another open source .NET implementation'
-* [dragon](https://github.com/bjhua/dragon) - a simple SSA-based compiler
 * [Eclipse Common Lisp](https://github.com/blakemcbride/eclipse-lisp) - Elwood Corporation's Lisp system, C library, and translator
 * [ELinks](http://elinks.cz) - a full-featured text WWW browser
 * [elite-lang](https://github.com/elite-lang/EliteOld) - a Script-oriented compiler
@@ -22,7 +20,6 @@ A list of known users of some variant of this collector:
 * [Escargot](https://github.com/Samsung/escargot) - a memory optimized JavaScript engine for mid-range devices
 * [Ferret](https://ferret-lang.org) - a free software lisp implementation designed to be used in real time embedded control systems
 * [FLINT](https://www.flintlib.org/) - a C library for doing number theory
-* [Fork-Lang](https://github.com/henfredemars/Fork-Lang) - the Fork programming language compiler and runtime
 * [GAP](https://github.com/gap-system/gap) - a system for computational discrete algebra
 * [GCJ](https://gcc.gnu.org/onlinedocs/gcc-4.8.5/gcj/) - the static GNU Compiler for Java (here is an attempt to [integrate GCJ](https://github.com/Zopolis4/gcj) back into gcc)
 * [gclua](https://github.com/ianmaclarty/gclua) - a modified Lua interpreter that uses libgc
@@ -38,7 +35,6 @@ A list of known users of some variant of this collector:
 * [Irssi](http://irssi.org/) - IRC client
 * [jack](https://github.com/badlogic/jack) - Java to C transpiler
 * [Jato VM](https://github.com/jatovm/jato) - Java VM implementation with JIT for x86
-* [Java-Lite Compiler](https://github.com/lilykriopelle/compiler) - a compiler for a simple object oriented language whose features mirror those of Java
 * [JCGO](https://github.com/ivmai/jcgo) - Java source to C code translator
 * [Kaya language](https://kayalang.org/download/compiling/)
 * [libscheme](http://www.cs.indiana.edu/scheme-repository/libscheme-vhll/final.html) by Brent Benson
@@ -79,7 +75,6 @@ A list of known users of some variant of this collector:
 * [Stencyl game maker](https://linuxhint.com/stencyl-games-coding-linux)
 * [STklos Scheme](https://github.com/egallesio/STklos) - a free Scheme system compliant with the languages features defined in R7RS
 * [TeX Live](https://www.tug.org/texlive/) - a comprehensive TeX system (actually libgc is used by Asymptote inside)
-* [tigerc](https://github.com/joseluisdiaz/tigerc) - a tiger compiler in scala
 * [Titanium](http://titanium.cs.berkeley.edu) - a Berkeley research parallel Java 1.4 superset to C translator
 * [Toba](http://www.cs.arizona.edu/projects/sumatra/toba/) - a Java Virtual Machine to C translator
 * [treecc](https://github.com/rweather/treecc) - Tree Compiler-Compiler
