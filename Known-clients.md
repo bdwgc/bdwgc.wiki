@@ -1,4 +1,5 @@
 A list of known users of some variant of this collector:
+* [Acton](https://github.com/actonlang/acton) - a fault tolerant distributed programming environment for writing scalable and robust applications
 * [Asymptote](http://asymptote.sf.net/) - LaTeX-compatible vector graphics language
 * [autogen](https://www.gnu.org/software/autogen/) - a tool to simplify the creation and maintenance of programs with large amounts of repetitious text
 * [Bigloo Scheme](http://www-sop.inria.fr/mimosa/fp/Bigloo/) by Manuel Serrano and others
