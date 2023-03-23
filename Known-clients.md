@@ -7,9 +7,11 @@ A list of known users of some variant of this collector:
 * [boehmgc-ada](https://github.com/ytomino/boehmgc-ada) - Boehm GC interface library for gcc-Ada (GNAT)
 * [cacaovm](http://www.cacaojvm.org) - Java VM implementation with JIT
 * [Camloo ML compilers](https://github.com/samoht/camloo) by Manuel Serrano and others
+* [CapableVMs](https://github.com/capablevms) - a research project how VMs can utilize hardware capabilities (e.g. CHERI)
 * [Cecil](http://www.cs.washington.edu/research/projects/cecil/www/cecil-home.html) by University of Washington
 * [clasp](https://github.com/clasp-developers/clasp) - clasp Common Lisp environment
 * [Crystal](https://crystal-lang.org), a general-purpose object-oriented programming language
+* [Codon](https://github.com/exaloop/codon) - a high-performance, zero-overhead, extensible Python compiler using LLVM
 * [cyclone](https://github.com/mingodad/cyclone) - Cyclone language compiler
 * [D](https://dlang.org) (Dlang), an object-oriented imperative multi-paradigm system programming language
 * [Delphi API unit for Boehm GC](http://cc.embarcadero.com/Item/21646)
