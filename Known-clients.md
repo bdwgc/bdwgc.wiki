@@ -38,6 +38,7 @@ A list of known users of some variant of this collector:
 * [Ironclad C++](https://github.com/crdelozier/ironclad) - a library-augmented type-safe subset of C++
 * [Irssi](http://irssi.org/) - IRC client
 * [jack](https://github.com/badlogic/jack) - Java to C transpiler
+* [jank](https://jank-lang.org) - a Clojure dialect hosted on LLVM with native C++ interop
 * [Jato VM](https://github.com/jatovm/jato) - Java VM implementation with JIT for x86
 * [JCGO](https://github.com/ivmai/jcgo) - Java source to C code translator
 * [Kaya language](https://kayalang.org/download/compiling/)
