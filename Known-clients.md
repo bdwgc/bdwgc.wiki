@@ -46,6 +46,7 @@ A list of known users of some variant of this collector:
 * [Liberty Eiffel](https://github.com/gitGNU/gnu_liberty-eiffel) - the GNU compiler for the Eiffel programming language, a continuation of SmartEiffel
 * [LilyPond](https://lilypond.org/) - a music engraving program
 * [Liquid War 6](https://www.gnu.org/software/liquidwar6/) - a multiplayer wargame (actually libgc is used by Guile inside)
+* [lwnode](https://github.com/Samsung/lwnode) - a memory efficient (Lightweight) Node.js implementation
 * [Macaulay2](http://www2.macaulay2.com/Macaulay2/) - a system to support research in algebraic geometry and commutative algebra
 * [madlib](https://github.com/madlib-lang/madlib) - Madlib language compiler
 * [MCP](http://managedcpp.sourceforge.net) - Managed C++ GC on top of BDWGC
