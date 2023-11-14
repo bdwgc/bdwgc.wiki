@@ -48,6 +48,7 @@ A list of known users of some variant of this collector:
 * [Liquid War 6](https://www.gnu.org/software/liquidwar6/) - a multiplayer wargame (actually libgc is used by Guile inside)
 * [lwnode](https://github.com/Samsung/lwnode) - a memory efficient (Lightweight) Node.js implementation
 * [Macaulay2](http://www2.macaulay2.com/Macaulay2/) - a system to support research in algebraic geometry and commutative algebra
+* [MAD-X](https://github.com/MethodicalAcceleratorDesign/MAD-X) - CERN application for designing particle accelerators
 * [madlib](https://github.com/madlib-lang/madlib) - Madlib language compiler
 * [MCP](http://managedcpp.sourceforge.net) - Managed C++ GC on top of BDWGC
 * [Mercury](https://github.com/Mercury-Language/mercury) - the Mercury logic programming system
