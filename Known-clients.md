@@ -45,6 +45,7 @@ A list of known users of some variant of this collector:
 * [Kaya language](https://kayalang.org/download/compiling/)
 * [libscheme](http://www.cs.indiana.edu/scheme-repository/libscheme-vhll/final.html) by Brent Benson
 * [Liberty Eiffel](https://github.com/gitGNU/gnu_liberty-eiffel) - the GNU compiler for the Eiffel programming language, a continuation of SmartEiffel
+* [libgc-d](https://github.com/lycus/libgc-d) - the D programming language bindings to libgc
 * [LilyPond](https://lilypond.org/) - a music engraving program
 * [Liquid War 6](https://www.gnu.org/software/liquidwar6/) - a multiplayer wargame (actually libgc is used by Guile inside)
 * [lwnode](https://github.com/Samsung/lwnode) - a memory efficient (Lightweight) Node.js implementation
