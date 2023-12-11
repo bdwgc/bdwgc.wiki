@@ -13,6 +13,7 @@ A list of known users of some variant of this collector:
 * [clasp](https://github.com/clasp-developers/clasp) - clasp Common Lisp environment
 * [Crystal](https://crystal-lang.org), a general-purpose object-oriented programming language
 * [Codon](https://github.com/exaloop/codon) - a high-performance, zero-overhead, extensible Python compiler using LLVM
+* [Coraza Proxy WASM](https://github.com/corazawaf/coraza-proxy-wasm) - proxy-wasm filter based on Coraza WAF
 * [cyclone](https://github.com/mingodad/cyclone) - Cyclone language compiler
 * [D](https://dlang.org) (Dlang), an object-oriented imperative multi-paradigm system programming language
 * [Delphi API unit for Boehm GC](http://cc.embarcadero.com/Item/21646)
