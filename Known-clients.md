@@ -99,4 +99,5 @@ A list of known users of some variant of this collector:
 * [X10](https://github.com/x10-lang/x10) - core implementation of X10 programming language
 * Xerox DocuPrint printer software (some versions)
 * [xic](https://github.com/ralphrecto/xic) - a compiler for the Xi programming language
+* [zig-libgc](https://www.opensourceagenda.com/projects/zig-libgc) - Zig-friendly library for interfacing with libgc
 * [Zile](http://www.gnu.org/s/zile), [Zile-on-Guile](https://github.com/spk121/zile) - a text editor development kit
