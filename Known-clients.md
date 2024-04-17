@@ -44,6 +44,7 @@ A list of known users of some variant of this collector:
 * [Jato VM](https://github.com/jatovm/jato) - Java VM implementation with JIT for x86
 * [JCGO](https://github.com/ivmai/jcgo) - Java source to C code translator
 * [Kaya language](https://kayalang.org/download/compiling/)
+* [Kiesel](https://codeberg.org/kiesel-js/kiesel) - a small well-rounded JavaScript engine written in Zig
 * [libscheme](http://www.cs.indiana.edu/scheme-repository/libscheme-vhll/final.html) by Brent Benson
 * [Liberty Eiffel](https://github.com/gitGNU/gnu_liberty-eiffel) - the GNU compiler for the Eiffel programming language, a continuation of SmartEiffel
 * [libgc-d](https://github.com/lycus/libgc-d) - the D programming language bindings to libgc
