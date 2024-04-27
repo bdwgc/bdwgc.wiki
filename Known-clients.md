@@ -3,6 +3,7 @@ A list of known users of some variant of this collector:
 * [Algol-68RS](https://github.com/coolbikerdad/Algol-68RS-Source/) - the RSRE Algol-68RS compiler
 * [Asymptote](http://asymptote.sf.net/) - LaTeX-compatible vector graphics language
 * [autogen](https://www.gnu.org/software/autogen/) - a tool to simplify the creation and maintenance of programs with large amounts of repetitious text
+* [bdwgc-d](https://github.com/kassane/bdwgc-d) - the D programming language bindings to libgc (more dated work: [libgc-d](https://github.com/lycus/libgc-d))
 * [Bigloo Scheme](http://www-sop.inria.fr/mimosa/fp/Bigloo/) by Manuel Serrano and others
 * [BlitzMax NG](https://github.com/bmx-ng/brl.mod) - a fast cross-platform, open-source, programming language
 * [boehmgc-ada](https://github.com/ytomino/boehmgc-ada) - Boehm GC interface library for gcc-Ada (GNAT)
@@ -47,7 +48,6 @@ A list of known users of some variant of this collector:
 * [Kiesel](https://codeberg.org/kiesel-js/kiesel) - a small well-rounded JavaScript engine written in Zig
 * [libscheme](http://www.cs.indiana.edu/scheme-repository/libscheme-vhll/final.html) by Brent Benson
 * [Liberty Eiffel](https://github.com/gitGNU/gnu_liberty-eiffel) - the GNU compiler for the Eiffel programming language, a continuation of SmartEiffel
-* [libgc-d](https://github.com/lycus/libgc-d) - the D programming language bindings to libgc
 * [LilyPond](https://lilypond.org/) - a music engraving program
 * [Liquid War 6](https://www.gnu.org/software/liquidwar6/) - a multiplayer wargame (actually libgc is used by Guile inside)
 * [lwnode](https://github.com/Samsung/lwnode) - a memory efficient (Lightweight) Node.js implementation
