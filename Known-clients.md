@@ -69,7 +69,6 @@ A list of known users of some variant of this collector:
 * [Nim](https://github.com/nim-lang/Nim) - a statically-typed compiled systems programming language
 * [Nit language](https://nitlanguage.org)
 * [Nix](https://github.com/NixOS/nix) - a purely functional package manager
-* [ooc](https://github.com/ooc-lang/rock) - self-hosted ooc compiler that generates c99
 * [OpenModelica](https://github.com/OpenModelica) - an open-source Modelica-based modeling and simulation environment
 * [p4c](https://github.com/p4lang/p4c) - P4 language reference compiler
 * [pclu](https://github.com/npe9/pclu) - the portable CLU compiler
@@ -78,6 +77,7 @@ A list of known users of some variant of this collector:
 * [PyPy](https://www.pypy.org) - a fast compliant alternative implementation of Python (RPython)
 * [Racket](https://racket-lang.org/) - a general-purpose multi-paradigm programming language based on the Scheme dialect of Lisp
 * [RoboVM](https://github.com/MobiVM/robovm) - ahead of time compiler for JVM bytecode targeting iOS, Mac OSX and Linux (MobiVM)
+* [rock](https://github.com/ooc-lang/rock) - self-hosted ooc language compiler that generates c99
 * Rust binding of bdwgc: [bdwgc-alloc](https://github.com/raviqqe/bdwgc-alloc), [rust libgc](https://github.com/softdevteam/libgc) (more dated works: [playXE boehm-rs](https://github.com/playXE/boehm-rs), [boehm_gc for Rust](https://github.com/swgillespie/boehm_gc_allocator), [huonw boehm-rs](https://github.com/huonw/boehm-rs), [rust Boehm](https://github.com/Inspiravetion/Boehm), [bdwgc-sys](https://gitlab.com/0jcrespo1996/bdwgc-sys))
 * [sanic](https://github.com/Azer0s/sanic) - a simple and small HTTP framework written in C
 * [SWI-Prolog](http://www.swi-prolog.org) - a comprehensive Prolog compiler and development environment
