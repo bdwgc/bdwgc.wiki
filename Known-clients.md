@@ -71,7 +71,7 @@ A list of known users of some variant of this collector:
 * [Nix](https://github.com/NixOS/nix) - a purely functional package manager
 * [OpenModelica](https://github.com/OpenModelica) - an open-source Modelica-based modeling and simulation environment
 * [p4c](https://github.com/p4lang/p4c) - P4 language reference compiler
-* [pclu](https://github.com/npe9/pclu) - the portable CLU compiler
+* [pclu](https://github.com/nbuwe/pclu) - the portable CLU compiler
 * [PluotSorbet](https://github.com/mozilla/pluotsorbet) - a J2ME-compatible virtual machine written in JavaScript
 * [Poke](http://www.jemarch.net/poke) - an interactive, extensible editor for binary data
 * [PyPy](https://www.pypy.org) - a fast compliant alternative implementation of Python (RPython)
