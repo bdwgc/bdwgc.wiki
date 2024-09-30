@@ -69,6 +69,7 @@ A list of known users of some variant of this collector:
 * [Nim](https://github.com/nim-lang/Nim) - a statically-typed compiled systems programming language
 * [Nit language](https://nitlanguage.org)
 * [Nix](https://github.com/NixOS/nix) - a purely functional package manager
+* [oo2c](https://github.com/Spirit-of-Oberon/oo2c) - Optimizing Oberon-2 Compiler
 * [OpenModelica](https://github.com/OpenModelica) - an open-source Modelica-based modeling and simulation environment
 * [p4c](https://github.com/p4lang/p4c) - P4 language reference compiler
 * [pclu](https://github.com/nbuwe/pclu) - the portable CLU compiler
