@@ -77,6 +77,7 @@ A list of known users of some variant of this collector:
 * [Poke](http://www.jemarch.net/poke) - an interactive, extensible editor for binary data
 * [PyPy](https://www.pypy.org) - a fast compliant alternative implementation of Python (RPython)
 * [Racket](https://racket-lang.org/) - a general-purpose multi-paradigm programming language based on the Scheme dialect of Lisp
+* [Radium](https://github.com/kmatheussen/radium) - a graphical music editor
 * [RoboVM](https://github.com/MobiVM/robovm) - ahead of time compiler for JVM bytecode targeting iOS, Mac OSX and Linux (MobiVM)
 * [rock](https://github.com/ooc-lang/rock) - self-hosted ooc language compiler that generates c99
 * Rust binding of bdwgc: [bdwgc-alloc](https://github.com/raviqqe/bdwgc-alloc), [rust libgc](https://github.com/softdevteam/libgc) (more dated works: [playXE boehm-rs](https://github.com/playXE/boehm-rs), [boehm_gc for Rust](https://github.com/swgillespie/boehm_gc_allocator), [huonw boehm-rs](https://github.com/huonw/boehm-rs), [rust Boehm](https://github.com/Inspiravetion/Boehm), [bdwgc-sys](https://gitlab.com/0jcrespo1996/bdwgc-sys))
