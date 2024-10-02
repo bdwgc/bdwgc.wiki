@@ -11,6 +11,7 @@ A list of known users of some variant of this collector:
 * [Camloo ML compilers](https://github.com/samoht/camloo) by Manuel Serrano and others
 * [CapableVMs](https://github.com/capablevms) - a research project how VMs can utilize hardware capabilities (e.g. CHERI)
 * [Cecil](http://www.cs.washington.edu/research/projects/cecil/www/cecil-home.html) by University of Washington
+* [Cedar](https://archive.org/stream/bitsavers_xeroxparccLanguageOverviewVersion5.2Jun1986_2226290/09_Cedar_Language_Overview_Version_5.2_Jun1986_djvu.txt) - Xerox Cedar programming environment
 * [clasp](https://github.com/clasp-developers/clasp) - clasp Common Lisp environment
 * [Crystal](https://crystal-lang.org), a general-purpose object-oriented programming language
 * [Codon](https://github.com/exaloop/codon) - a high-performance, zero-overhead, extensible Python compiler using LLVM
