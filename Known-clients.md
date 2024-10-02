@@ -94,7 +94,7 @@ A list of known users of some variant of this collector:
 * [Titanium](http://titanium.cs.berkeley.edu) - a Berkeley research parallel Java 1.4 superset to C translator
 * [Toba](http://www.cs.arizona.edu/projects/sumatra/toba/) - a Java Virtual Machine to C translator
 * [treecc](https://github.com/rweather/treecc) - Tree Compiler-Compiler
-* [Unity](https://github.com/Unity-Technologies/) / [IL2CPP](https://blog.unity.com/technology/an-introduction-to-ilcpp-internals) - a cross-platform game 3D engine developed by Unity Technologies ([list of games](https://en.wikipedia.org/wiki/List_of_Unity_games))
+* [Unity](https://github.com/Unity-Technologies/) / [IL2CPP](https://blog.unity.com/technology/an-introduction-to-ilcpp-internals) - a cross-platform game 3D engine developed by Unity Technologies ([list of games](https://ru.wikipedia.org/w/index.php?title=%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%98%D0%B3%D1%80%D1%8B_%D0%BD%D0%B0_%D0%B4%D0%B2%D0%B8%D0%B6%D0%BA%D0%B5_Unity))
 * [V-lang](https://github.com/vlang/v) - Simple, fast, safe, compiled language for developing maintainable software
 * [Vesta](http://www.vestasys.org/) configuration management system
 * [Visual Prolog 6](http://www.visual-prolog.com/)
