@@ -33,7 +33,7 @@ A list of known users of some variant of this collector:
 * [gclua](https://github.com/ianmaclarty/gclua) - a modified Lua interpreter that uses libgc
 * [GNU Objective C runtime](http://gcc.gnu.org/onlinedocs/gcc/Objective-C.html)
 * [Gobo Eiffel](https://github.com/gobo-eiffel/gobo) - portable Eiffel tools and libraries
-* [Guile](https://www.gnu.org/software/guile/) - the preferred extension language system for the GNU Project
+* [Guile](https://www.gnu.org/software/guile/) - an implementation of the Scheme programming language
 * [Gwydion Dylan](https://github.com/dylan-hackers/gwydion) - compiler for Dylan targeting C
 * [Harmonia Project](http://www.cs.berkeley.edu/~harmonia/harmonia/index.html) by Berkeley
 * [hs-boehmgc](https://github.com/MateVM/hs-boehmgc) - Haskell bindings for Boehm GC
