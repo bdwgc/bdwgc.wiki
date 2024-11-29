@@ -93,6 +93,7 @@ A list of known users of some variant of this collector:
 * [Stencyl game maker](https://linuxhint.com/stencyl-games-coding-linux)
 * [STklos Scheme](https://github.com/egallesio/STklos) - a free Scheme system compliant with the languages features defined in R7RS
 * [TeX Live](https://www.tug.org/texlive/) - a comprehensive TeX system (actually libgc is used by Asymptote inside)
+* [Threat Grid Appliance](https://www.cisco.com/c/dam/en_us/about/doing_business/open_source/docs/ThreatGridAppliance-2181-1669136280.pdf) - Cisco malware protection solution with deep threat analytics
 * [Titanium](http://titanium.cs.berkeley.edu) - a Berkeley research parallel Java 1.4 superset to C translator
 * [Toba](http://www.cs.arizona.edu/projects/sumatra/toba/) - a Java Virtual Machine to C translator
 * [treecc](https://github.com/rweather/treecc) - Tree Compiler-Compiler
