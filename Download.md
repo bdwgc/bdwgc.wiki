@@ -100,9 +100,9 @@ Legend:
 See also Download page of BDWGC site: https://www.hboehm.info/gc/gc_source/
 
 Dependencies:
-* [libatomic_ops](https://github.com/ivmai/libatomic_ops/wiki/Download/)
+* [libatomic_ops](https://github.com/bdwgc/libatomic_ops/wiki/Download/)
 
-The archives of the BDWGC/libatomic_ops announcements and technical discussions (Dec 2002 - Apr 2017):
+The archives of the BDWGC (including libatomic_ops) announcements and technical discussions (Dec 2002 - Apr 2017):
 * [bdwgc-announce](https://github.com/ivmai/bdwgc/files/1037650/bdwgc-announce-mailing-list-archive-2014_02.tar.gz)
 * [bdwgc](https://github.com/ivmai/bdwgc/files/1038163/bdwgc-mailing-list-archive-2017_04.tar.gz)
 
