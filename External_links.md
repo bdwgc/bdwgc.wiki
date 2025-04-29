@@ -11,6 +11,6 @@ Useful BDWGC external links:
 * [Downloads counter](https://tooomm.github.io/github-release-stats/?username=ivmai&repository=bdwgc)
 * [Launchpad](https://launchpad.net/libgc)
 * [Linux *-devel packages](https://pkgs.org/download/libgc-devel)
-* [MS VC dependency manager](https://github.com/Microsoft/vcpkg)
+* [MS VC dependency manager](https://github.com/microsoft/vcpkg/tree/master/ports/bdwgc)
 * [Repology](https://repology.org/metapackage/boehm-gc/packages)
 * [RPM resource](https://rpmfind.net/linux/rpm2html/search.php?query=libgc) ([*-devel](https://rpmfind.net/linux/rpm2html/search.php?query=libgc-devel))
