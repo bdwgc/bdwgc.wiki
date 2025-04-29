@@ -12,6 +12,6 @@ Useful BDWGC external links:
 * [Conan package manager](https://conan.io/center/recipes/bdwgc)
 * [Launchpad](https://launchpad.net/libgc)
 * [Linux *-devel packages](https://pkgs.org/download/libgc-devel)
-* [MS VC package manager](https://github.com/microsoft/vcpkg/tree/master/ports/bdwgc)
+* [Microsoft VC package manager](https://vcpkg.io/en/package/bdwgc)
 * [Repology](https://repology.org/metapackage/boehm-gc/packages)
 * [RPM resource](https://rpmfind.net/linux/rpm2html/search.php?query=libgc) ([*-devel](https://rpmfind.net/linux/rpm2html/search.php?query=libgc-devel))
