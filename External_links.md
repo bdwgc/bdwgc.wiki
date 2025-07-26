@@ -10,6 +10,7 @@ Useful BDWGC external links:
 * [Debian tracker](https://tracker.debian.org/pkg/libgc)
 * [Downloads counter](https://tooomm.github.io/github-release-stats/?username=bdwgc&repository=bdwgc)
 * [Conan package manager](https://conan.io/center/recipes/bdwgc)
+* [Introduction by DeepWiki](https://deepwiki.com/bdwgc/bdwgc)
 * [Launchpad](https://launchpad.net/libgc)
 * [Linux *-devel packages](https://pkgs.org/download/libgc-devel)
 * [Microsoft VC package manager](https://vcpkg.io/en/package/bdwgc)
