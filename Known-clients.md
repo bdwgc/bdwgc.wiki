@@ -30,6 +30,7 @@ A list of known users of some variant of this collector:
 * [FLINT](https://www.flintlib.org/) - a C library for doing number theory
 * [Fuzion](https://github.com/tokiwa-software/fuzion) - A language that unifies concepts to improve productivity and to use tools for performance
 * [GAP](https://github.com/gap-system/gap) - a system for computational discrete algebra
+* [gc.zig](https://github.com/johan0A/gc.zig) - Zig programming language bindings to bdwgc garbage collector (more dated work: [zig-libgc](https://github.com/mitchellh/zig-libgc))
 * [GCJ](https://gcc.gnu.org/onlinedocs/gcc-4.8.5/gcj/) - the static GNU Compiler for Java (here is an attempt to [integrate GCJ](https://github.com/Zopolis4/gcj) back into gcc)
 * [gclua](https://github.com/ianmaclarty/gclua) - a modified Lua interpreter that uses libgc
 * [GNU Objective C runtime](http://gcc.gnu.org/onlinedocs/gcc/Objective-C.html)
@@ -109,5 +110,4 @@ A list of known users of some variant of this collector:
 * [X10](https://github.com/x10-lang/x10) - core implementation of X10 programming language
 * Xerox DocuPrint printer software (some versions)
 * [xic](https://github.com/ralphrecto/xic) - a compiler for the Xi programming language
-* [zig-libgc](https://github.com/mitchellh/zig-libgc) - Zig-friendly library for interfacing with libgc
 * [Zile](http://www.gnu.org/s/zile), [Zile-on-Guile](https://github.com/spk121/zile) - a text editor development kit
