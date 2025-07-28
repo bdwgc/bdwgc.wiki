@@ -85,7 +85,7 @@ A list of known users of some variant of this collector:
 * [rho](https://github.com/rho-devel/rho) - VM for R language
 * [RoboVM](https://github.com/MobiVM/robovm) - ahead of time compiler for JVM bytecode targeting iOS, Mac OSX and Linux (MobiVM)
 * [rock](https://github.com/ooc-lang/rock) - self-hosted ooc language compiler that generates c99
-* Rust binding of bdwgc: [bdwgc-alloc](https://github.com/raviqqe/bdwgc-alloc), [rust libgc](https://github.com/softdevteam/libgc) (more dated works: [playXE boehm-rs](https://github.com/playXE/boehm-rs), [boehm_gc for Rust](https://github.com/swgillespie/boehm_gc_allocator), [huonw boehm-rs](https://github.com/huonw/boehm-rs), [rust Boehm](https://github.com/Inspiravetion/Boehm), [bdwgc-sys](https://gitlab.com/0jcrespo1996/bdwgc-sys))
+* Rust binding of bdwgc: [bdwgc-alloc](https://github.com/raviqqe/bdwgc-alloc) (more dated works: [rust libgc](https://github.com/softdevteam/libgc), [playXE boehm-rs](https://github.com/playXE/boehm-rs), [boehm_gc for Rust](https://github.com/swgillespie/boehm_gc_allocator), [huonw boehm-rs](https://github.com/huonw/boehm-rs), [rust Boehm](https://github.com/Inspiravetion/Boehm), [bdwgc-sys](https://gitlab.com/0jcrespo1996/bdwgc-sys))
 * [sanic](https://github.com/Azer0s/sanic) - a simple and small HTTP framework written in C
 * [SWI-Prolog](http://www.swi-prolog.org) - a comprehensive Prolog compiler and development environment
 * [Sather](http://www1.icsi.berkeley.edu/~sather/) - an object oriented language designed to be simple, efficient, safe, flexible and non-proprietary
