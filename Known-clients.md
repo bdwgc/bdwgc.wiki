@@ -4,7 +4,7 @@ A list of known users of some variant of this collector:
 * [Anydream il2cpp](https://github.com/anydream/il2cpp) - a MSIL/C# to C++ converter (not related to Unity)
 * [Asymptote](http://asymptote.sf.net/) - LaTeX-compatible vector graphics language
 * [autogen](https://www.gnu.org/software/autogen/) - a tool to simplify the creation and maintenance of programs with large amounts of repetitious text
-* [bdwgc-d](https://github.com/kassane/bdwgc-d) - the D programming language bindings to libgc (more dated work: [libgc-d](https://github.com/lycus/libgc-d))
+* [bdwgc-d](https://github.com/bdwgc/bdwgc-d) - the D programming language bindings to libgc (more dated work: [libgc-d](https://github.com/lycus/libgc-d))
 * [Bigloo Scheme](http://www-sop.inria.fr/mimosa/fp/Bigloo/) by Manuel Serrano and others
 * [BlitzMax NG](https://github.com/bmx-ng/brl.mod) - a fast cross-platform, open-source, programming language
 * [boehmgc-ada](https://github.com/ytomino/boehmgc-ada) - Boehm GC interface library for gcc-Ada (GNAT)
