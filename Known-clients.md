@@ -108,6 +108,7 @@ A list of known users of some variant of this collector:
 * [Vesta](http://www.vestasys.org/) configuration management system
 * [Visual Prolog 6](http://www.visual-prolog.com/)
 * [W3m](http://w3m.sourceforge.net/) - a text-based web browser
+* [WALRUS](https://github.com/Samsung/walrus) - WebAssembly lightweight runtime
 * [X10](https://github.com/x10-lang/x10) - core implementation of X10 programming language
 * Xerox DocuPrint printer software (some versions)
 * [xic](https://github.com/ralphrecto/xic) - a compiler for the Xi programming language
