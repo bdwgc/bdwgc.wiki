@@ -5,6 +5,7 @@ A list of known users of some variant of this collector:
 * [Asymptote](http://asymptote.sf.net/) - LaTeX-compatible vector graphics language
 * [autogen](https://www.gnu.org/software/autogen/) - a tool to simplify the creation and maintenance of programs with large amounts of repetitious text
 * [bdwgc-d](https://github.com/bdwgc/bdwgc-d) - the D programming language bindings to libgc (more dated work: [libgc-d](https://github.com/lycus/libgc-d))
+* [bdwgc-rust](https://github.com/bdwgc/bdwgc-rust) - Rust binding to bdwgc (also known as bdwgc-alloc, more dated works: [rust libgc](https://github.com/softdevteam/libgc), [playXE boehm-rs](https://github.com/playXE/boehm-rs), [boehm_gc for Rust](https://github.com/swgillespie/boehm_gc_allocator), [huonw boehm-rs](https://github.com/huonw/boehm-rs), [rust Boehm](https://github.com/Inspiravetion/Boehm), [bdwgc-sys](https://gitlab.com/0jcrespo1996/bdwgc-sys))
 * [Bigloo Scheme](http://www-sop.inria.fr/mimosa/fp/Bigloo/) by Manuel Serrano and others
 * [BlitzMax NG](https://github.com/bmx-ng/brl.mod) - a fast cross-platform, open-source, programming language
 * [boehmgc-ada](https://github.com/ytomino/boehmgc-ada) - Boehm GC interface library for gcc-Ada (GNAT)
@@ -87,7 +88,6 @@ A list of known users of some variant of this collector:
 * [rho](https://github.com/rho-devel/rho) - VM for R language
 * [RoboVM](https://github.com/MobiVM/robovm) - ahead of time compiler for JVM bytecode targeting iOS, Mac OSX and Linux (MobiVM)
 * [rock](https://github.com/ooc-lang/rock) - self-hosted ooc language compiler that generates c99
-* Rust binding of bdwgc: [bdwgc-rust](https://github.com/bdwgc/bdwgc-rust) (also known as bdwgc-alloc, more dated works: [rust libgc](https://github.com/softdevteam/libgc), [playXE boehm-rs](https://github.com/playXE/boehm-rs), [boehm_gc for Rust](https://github.com/swgillespie/boehm_gc_allocator), [huonw boehm-rs](https://github.com/huonw/boehm-rs), [rust Boehm](https://github.com/Inspiravetion/Boehm), [bdwgc-sys](https://gitlab.com/0jcrespo1996/bdwgc-sys))
 * [sanic](https://github.com/Azer0s/sanic) - a simple and small HTTP framework written in C
 * [SWI-Prolog](http://www.swi-prolog.org) - a comprehensive Prolog compiler and development environment
 * [Sather](http://www1.icsi.berkeley.edu/~sather/) - an object oriented language designed to be simple, efficient, safe, flexible and non-proprietary
