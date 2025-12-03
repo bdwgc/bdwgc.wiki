@@ -6,6 +6,7 @@ A list of known users of some variant of this collector:
 * [autogen](https://www.gnu.org/software/autogen/) - a tool to simplify the creation and maintenance of programs with large amounts of repetitious text
 * [bdwgc-d](https://github.com/bdwgc/bdwgc-d) - the D programming language bindings to libgc (more dated work: [libgc-d](https://github.com/lycus/libgc-d))
 * [bdwgc-rust](https://github.com/bdwgc/bdwgc-rust) - Rust binding to bdwgc (also known as bdwgc-alloc, more dated works: [rust libgc](https://github.com/softdevteam/libgc), [playXE boehm-rs](https://github.com/playXE/boehm-rs), [boehm_gc for Rust](https://github.com/swgillespie/boehm_gc_allocator), [huonw boehm-rs](https://github.com/huonw/boehm-rs), [rust Boehm](https://github.com/Inspiravetion/Boehm), [bdwgc-sys](https://gitlab.com/0jcrespo1996/bdwgc-sys))
+* [bdwgc-zig](https://github.com/bdwgc/bdwgc-zig) - Zig programming language bindings to bdwgc garbage collector (more dated works: [gc.zig](https://github.com/johan0A/gc.zig), [zig-libgc](https://github.com/mitchellh/zig-libgc))
 * [Bigloo Scheme](http://www-sop.inria.fr/mimosa/fp/Bigloo/) by Manuel Serrano and others
 * [BlitzMax NG](https://github.com/bmx-ng/brl.mod) - a fast cross-platform, open-source, programming language
 * [boehmgc-ada](https://github.com/ytomino/boehmgc-ada) - Boehm GC interface library for gcc-Ada (GNAT)
@@ -32,7 +33,6 @@ A list of known users of some variant of this collector:
 * [FLINT](https://www.flintlib.org/) - a C library for doing number theory
 * [Fuzion](https://github.com/tokiwa-software/fuzion) - A language that unifies concepts to improve productivity and to use tools for performance
 * [GAP](https://github.com/gap-system/gap) - a system for computational discrete algebra
-* [gc.zig](https://github.com/johan0A/gc.zig) - Zig programming language bindings to bdwgc garbage collector (more dated work: [zig-libgc](https://github.com/mitchellh/zig-libgc))
 * [GCJ](https://gcc.gnu.org/onlinedocs/gcc-4.8.5/gcj/) - the static GNU Compiler for Java (here is an attempt to [integrate GCJ](https://github.com/Zopolis4/gcj) back into gcc)
 * [gclua](https://github.com/ianmaclarty/gclua) - a modified Lua interpreter that uses libgc
 * [GNU Objective C runtime](http://gcc.gnu.org/onlinedocs/gcc/Objective-C.html)
