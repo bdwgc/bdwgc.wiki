@@ -93,6 +93,7 @@ A list of known users of some variant of this collector:
 * [Sather](http://www1.icsi.berkeley.edu/~sather/) - an object oriented language designed to be simple, efficient, safe, flexible and non-proprietary
 * [Scala Native](https://github.com/scala-native/scala-native)
 * [Shed Skin](http://shedskin.github.io) - an experimental Python-to-C++ translator
+* [SigScheme](https://github.com/uim/sigscheme) - an R5RS Scheme interpreter for embedded use (uses [libgcroots](https://github.com/uim/libgcroots) fork)
 * [SJS](https://github.com/Samsung/SJS) - a static ahead of time compiler for a subset of JavaScript
 * [STELLA](https://www.isi.edu/isd/LOOM/Stella/) - a Lisp-style symbolic programming language
 * [Stencyl game maker](https://linuxhint.com/stencyl-games-coding-linux)
