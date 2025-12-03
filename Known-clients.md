@@ -15,9 +15,9 @@ A list of known users of some variant of this collector:
 * [Cecil](http://www.cs.washington.edu/research/projects/cecil/www/cecil-home.html) by University of Washington
 * [Cedar](https://archive.org/stream/bitsavers_xeroxparccLanguageOverviewVersion5.2Jun1986_2226290/09_Cedar_Language_Overview_Version_5.2_Jun1986_djvu.txt) - Xerox Cedar programming environment
 * [clasp](https://github.com/clasp-developers/clasp) - clasp Common Lisp environment
-* [Crystal](https://crystal-lang.org), a general-purpose object-oriented programming language
 * [Codon](https://github.com/exaloop/codon) - a high-performance, zero-overhead, extensible Python compiler using LLVM
 * [Coraza Proxy WASM](https://github.com/corazawaf/coraza-proxy-wasm) - proxy-wasm filter based on Coraza WAF
+* [Crystal](https://crystal-lang.org), a general-purpose object-oriented programming language
 * [culibs](https://github.com/paurkedal/culibs) - Garbage Collected C Libraries (a set of libraries of basic and special-purpose types and functions)
 * [cyclone](https://github.com/mingodad/cyclone) - Cyclone language compiler
 * [D](https://dlang.org) (Dlang), an object-oriented imperative multi-paradigm system programming language
@@ -51,8 +51,8 @@ A list of known users of some variant of this collector:
 * [JCGO](https://github.com/ivmai/jcgo) - Java source to C code translator
 * [Kaya language](https://kayalang.org/download/compiling/)
 * [Kiesel](https://codeberg.org/kiesel-js/kiesel) - a small well-rounded JavaScript engine written in Zig
-* [libscheme](http://www.cs.indiana.edu/scheme-repository/libscheme-vhll/final.html) by Brent Benson
 * [Liberty Eiffel](https://github.com/gitGNU/gnu_liberty-eiffel) - the GNU compiler for the Eiffel programming language, a continuation of SmartEiffel
+* [libscheme](http://www.cs.indiana.edu/scheme-repository/libscheme-vhll/final.html) by Brent Benson
 * [LilyPond](https://lilypond.org/) - a music engraving program
 * [Liquid War 6](https://www.gnu.org/software/liquidwar6/) - a multiplayer wargame (actually libgc is used by Guile inside)
 * [llgo](https://github.com/goplus/llgo) - a Go compiler based on LLVM to better integrate Go with the C ecosystem
@@ -72,10 +72,10 @@ A list of known users of some variant of this collector:
 * [NAGWare f90](http://www.nag.co.uk/nagware/NP/NP_desc.asp) - Fortran 90 compiler
 * [Nautilus](https://github.com/HExSA-Lab/nautilus) - an example of Aerokernel, a very thin kernel-layer exposed directly to runtime
 * [Neko](https://nekovm.org/) - VM for a high-level dynamically-typed programming language
-* [nottinygc](https://github.com/wasilibs/nottinygc) - a higher-performance allocator for TinyGo WASI apps
 * [Nim](https://github.com/nim-lang/Nim) - a statically-typed compiled systems programming language
 * [Nit language](https://nitlanguage.org)
 * [Nix](https://github.com/NixOS/nix) - a purely functional package manager
+* [nottinygc](https://github.com/wasilibs/nottinygc) - a higher-performance allocator for TinyGo WASI apps
 * [oo2c](https://github.com/Spirit-of-Oberon/oo2c) - Optimizing Oberon-2 Compiler
 * [OpenModelica](https://github.com/OpenModelica) - an open-source Modelica-based modeling and simulation environment
 * [p4c](https://github.com/p4lang/p4c) - P4 language reference compiler
@@ -89,7 +89,6 @@ A list of known users of some variant of this collector:
 * [RoboVM](https://github.com/MobiVM/robovm) - ahead of time compiler for JVM bytecode targeting iOS, Mac OSX and Linux (MobiVM)
 * [rock](https://github.com/ooc-lang/rock) - self-hosted ooc language compiler that generates c99
 * [sanic](https://github.com/Azer0s/sanic) - a simple and small HTTP framework written in C
-* [SWI-Prolog](http://www.swi-prolog.org) - a comprehensive Prolog compiler and development environment
 * [Sather](http://www1.icsi.berkeley.edu/~sather/) - an object oriented language designed to be simple, efficient, safe, flexible and non-proprietary
 * [Scala Native](https://github.com/scala-native/scala-native)
 * [Shed Skin](http://shedskin.github.io) - an experimental Python-to-C++ translator
@@ -98,6 +97,7 @@ A list of known users of some variant of this collector:
 * [STELLA](https://www.isi.edu/isd/LOOM/Stella/) - a Lisp-style symbolic programming language
 * [Stencyl game maker](https://linuxhint.com/stencyl-games-coding-linux)
 * [STklos Scheme](https://github.com/egallesio/STklos) - a free Scheme system compliant with the languages features defined in R7RS
+* [SWI-Prolog](http://www.swi-prolog.org) - a comprehensive Prolog compiler and development environment
 * [TeX Live](https://www.tug.org/texlive/) - a comprehensive TeX system (actually libgc is used by Asymptote inside)
 * [Threat Grid Appliance](https://www.cisco.com/c/dam/en_us/about/doing_business/open_source/docs/ThreatGridAppliance-2181-1669136280.pdf) - Cisco malware protection solution with deep threat analytics
 * [tinygo](https://github.com/tinygo-org/tinygo) - Go compiler for Microcontrollers and WebAssembly based on LLVM
