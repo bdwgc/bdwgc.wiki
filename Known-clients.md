@@ -29,6 +29,7 @@ A list of known users of some variant of this collector:
 * [elite-lang](https://github.com/elite-lang/EliteOld) - a Script-oriented compiler
 * [Embeddable Common Lisp](http://common-lisp.net/project/ecl) (ECL), a programming language, an implementation of Common Lisp
 * [Escargot](https://github.com/Samsung/escargot) - a memory optimized JavaScript engine for mid-range devices
+* [ferite](https://sourceforge.net/projects/ferite/) - a modern, lightweight, portable, thread-safe scripting engine with a language designed for rapid deployment
 * [Ferret](https://ferret-lang.org) - a free software lisp implementation designed to be used in real time embedded control systems
 * [FLINT](https://www.flintlib.org/) - a C library for doing number theory
 * [Fuzion](https://github.com/tokiwa-software/fuzion) - A language that unifies concepts to improve productivity and to use tools for performance
