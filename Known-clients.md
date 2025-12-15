@@ -74,6 +74,7 @@ A list of known users of some variant of this collector:
 * [NAGWare f90](http://www.nag.co.uk/nagware/NP/NP_desc.asp) - Fortran 90 compiler
 * [Nautilus](https://github.com/HExSA-Lab/nautilus) - an example of Aerokernel, a very thin kernel-layer exposed directly to runtime
 * [Neko](https://nekovm.org/) - VM for a high-level dynamically-typed programming language
+* [NGS](https://github.com/ngs-lang/ngs) - Next Generation Shell, a modern programming language for DevOps
 * [Nim](https://github.com/nim-lang/Nim) - a statically-typed compiled systems programming language
 * [Nit language](https://nitlanguage.org)
 * [Nix](https://github.com/NixOS/nix) - a purely functional package manager
