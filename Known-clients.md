@@ -68,6 +68,7 @@ A list of known users of some variant of this collector:
 * [Mercury](https://github.com/Mercury-Language/mercury) - the Mercury logic programming system
 * [micro-libgcj](http://ulibgcj.sourceforge.net) - a lightweight version of the GCJ
 * [micro-mitten](https://github.com/doctorn/micro-mitten) - a bare-bones Rust-like programming language, stripped down to simplify control-flow structures and the type system
+* [minilang](https://github.com/wrapl/minilang) - a small imperative language designed to be embedded into programs written in C
 * [Mono](http://www.mono-project.com) - an open source implementation of the .NET development framework (uses [SGen](https://www.mono-project.com/docs/advanced/garbage-collector/sgen/) now)
 * [mosh](https://github.com/higepon/mosh) - a free and fast interpreter for Scheme
 * [Mozilla](http://www.mozilla.org/) - browser (uses bdwgc as a leak detector)
