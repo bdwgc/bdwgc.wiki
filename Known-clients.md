@@ -36,6 +36,7 @@ A list of known users of some variant of this collector:
 * [GAP](https://github.com/gap-system/gap) - a system for computational discrete algebra
 * [GCJ](https://gcc.gnu.org/onlinedocs/gcc-4.8.5/gcj/) - the static GNU Compiler for Java (here is an attempt to [integrate GCJ](https://github.com/Zopolis4/gcj) back into gcc)
 * [gclua](https://github.com/ianmaclarty/gclua) - a modified Lua interpreter that uses libgc
+* [gcstr](https://github.com/xyproto/gcstr) - safe garbage-collected strings for C inspired by Go
 * [GNU Objective C runtime](http://gcc.gnu.org/onlinedocs/gcc/Objective-C.html)
 * [Gobo Eiffel](https://github.com/gobo-eiffel/gobo) - portable Eiffel tools and libraries
 * [Guile](https://www.gnu.org/software/guile/) - an implementation of the Scheme programming language
