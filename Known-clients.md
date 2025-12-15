@@ -54,6 +54,7 @@ A list of known users of some variant of this collector:
 * [Kaya language](https://kayalang.org/download/compiling/)
 * [Kiesel](https://codeberg.org/kiesel-js/kiesel) - a small well-rounded JavaScript engine written in Zig
 * [Liberty Eiffel](https://github.com/gitGNU/gnu_liberty-eiffel) - the GNU compiler for the Eiffel programming language, a continuation of SmartEiffel
+* [libhomfly](https://github.com/miguelmarco/libhomfly) - a library to compute the homfly polynomial of a link
 * [libscheme](http://www.cs.indiana.edu/scheme-repository/libscheme-vhll/final.html) by Brent Benson
 * [LilyPond](https://lilypond.org/) - a music engraving program
 * [Liquid War 6](https://www.gnu.org/software/liquidwar6/) - a multiplayer wargame (actually libgc is used by Guile inside)
