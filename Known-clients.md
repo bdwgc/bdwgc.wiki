@@ -10,6 +10,7 @@ A list of known users of some variant of this collector:
 * [Bigloo Scheme](http://www-sop.inria.fr/mimosa/fp/Bigloo/) by Manuel Serrano and others
 * [BlitzMax NG](https://github.com/bmx-ng/brl.mod) - a fast cross-platform, open-source, programming language
 * [boehmgc-ada](https://github.com/ytomino/boehmgc-ada) - Boehm GC interface library for gcc-Ada (GNAT)
+* [c-rrb](https://github.com/hypirion/c-rrb) - RRB-tree implemented as a library in C
 * [cacaovm](http://www.cacaojvm.org) - Java VM implementation with JIT
 * [Camloo ML compilers](https://github.com/samoht/camloo) by Manuel Serrano and others
 * [CapableVMs](https://github.com/capablevms) - a research project how VMs can utilize hardware capabilities (e.g. CHERI)
