@@ -92,6 +92,7 @@ A list of known users of some variant of this collector:
 * [sanic](https://github.com/Azer0s/sanic) - a simple and small HTTP framework written in C
 * [Sather](http://www1.icsi.berkeley.edu/~sather/) - an object oriented language designed to be simple, efficient, safe, flexible and non-proprietary
 * [Scala Native](https://github.com/scala-native/scala-native)
+* [SEE](https://www.adaptive-enterprises.com.au/~d/software/see/) - a full JavaScript interpreter and runtime library in C
 * [Shed Skin](http://shedskin.github.io) - an experimental Python-to-C++ translator
 * [SigScheme](https://github.com/uim/sigscheme) - an R5RS Scheme interpreter for embedded use (uses [libgcroots](https://github.com/uim/libgcroots) fork)
 * [SJS](https://github.com/Samsung/SJS) - a static ahead of time compiler for a subset of JavaScript
