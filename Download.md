@@ -50,7 +50,8 @@
 * [gc-7.2q.tar.gz](https://github.com/bdwgc/bdwgc/releases/download/v7.2q/gc-7.2q.tar.gz)
 * [gc-7.2r.tar.gz](https://github.com/bdwgc/bdwgc/releases/download/v7.2r/gc-7.2r.tar.gz)
 * [gc-7.2s.tar.gz](https://github.com/bdwgc/bdwgc/releases/download/v7.2s/gc-7.2s.tar.gz)
-* [gc-7.2t.tar.gz](https://github.com/bdwgc/bdwgc/releases/download/v7.2t/gc-7.2t.tar.gz) - latest legacy v7.2 release (rev. T)
+* [gc-7.2t.tar.gz](https://github.com/bdwgc/bdwgc/releases/download/v7.2t/gc-7.2t.tar.gz)
+* [gc-7.2u.tar.gz](https://github.com/bdwgc/bdwgc/releases/download/v7.2u/gc-7.2u.tar.gz) - latest legacy v7.2 release (rev. U)
 * [gc-7.3alpha2.tar.gz](https://github.com/bdwgc/bdwgc/files/1005588/gc-7.3alpha2.tar.gz)
 * [gc-7.4.0.tar.gz](https://github.com/bdwgc/bdwgc/files/1005602/gc-7.4.0.tar.gz)
 * [gc-7.4.2.tar.gz](https://github.com/bdwgc/bdwgc/files/1005610/gc-7.4.2.tar.gz)
@@ -67,7 +68,8 @@
 * [gc-7.4.24.tar.gz](https://github.com/bdwgc/bdwgc/releases/download/v7.4.24/gc-7.4.24.tar.gz)
 * [gc-7.4.26.tar.gz](https://github.com/bdwgc/bdwgc/releases/download/v7.4.26/gc-7.4.26.tar.gz)
 * [gc-7.4.28.tar.gz](https://github.com/bdwgc/bdwgc/releases/download/v7.4.28/gc-7.4.28.tar.gz)
-* [gc-7.4.30.tar.gz](https://github.com/bdwgc/bdwgc/releases/download/v7.4.30/gc-7.4.30.tar.gz) - latest legacy v7.4.x release
+* [gc-7.4.30.tar.gz](https://github.com/bdwgc/bdwgc/releases/download/v7.4.30/gc-7.4.30.tar.gz)
+* [gc-7.4.32.tar.gz](https://github.com/bdwgc/bdwgc/releases/download/v7.4.32/gc-7.4.32.tar.gz) - latest legacy v7.4.x release
 * [gc-7.6.0.tar.gz](https://github.com/bdwgc/bdwgc/files/1005477/gc-7.6.0.tar.gz)
 * [gc-7.6.2.tar.gz](https://github.com/bdwgc/bdwgc/releases/download/v7.6.2/gc-7.6.2.tar.gz) - **not** recommended for the downstream package maintainers (because of version-info incompatible change)
 * [gc-7.6.4.tar.gz](https://github.com/bdwgc/bdwgc/releases/download/v7.6.4/gc-7.6.4.tar.gz)
@@ -80,7 +82,8 @@
 * [gc-7.6.18.tar.gz](https://github.com/bdwgc/bdwgc/releases/download/v7.6.18/gc-7.6.18.tar.gz) (MD5: 329dd8c58125719c51761b7888f3d69c)
 * [gc-7.6.20.tar.gz](https://github.com/bdwgc/bdwgc/releases/download/v7.6.20/gc-7.6.20.tar.gz) (MD5: 0fffca82c939a5fea6b324a3ecc8b0f9)
 * [gc-7.6.22.tar.gz](https://github.com/bdwgc/bdwgc/releases/download/v7.6.22/gc-7.6.22.tar.gz) (MD5: 6abe6ad592e1976d7a28e5661a8ea7c9)
-* [gc-7.6.24.tar.gz](https://github.com/bdwgc/bdwgc/releases/download/v7.6.24/gc-7.6.24.tar.gz) (MD5: c82a0dfaea66589601c8136efd3b82ab) - latest legacy v7.6.x release
+* [gc-7.6.24.tar.gz](https://github.com/bdwgc/bdwgc/releases/download/v7.6.24/gc-7.6.24.tar.gz) (MD5: c82a0dfaea66589601c8136efd3b82ab)
+* [gc-7.6.26.tar.gz](https://github.com/bdwgc/bdwgc/releases/download/v7.6.26/gc-7.6.26.tar.gz) (MD5: 3abbbb50cf4e800c08f8fb781cb8c41d) - latest legacy v7.6.x release
 * [gc-8.0.0.tar.gz](https://github.com/bdwgc/bdwgc/releases/download/v8.0.0/gc-8.0.0.tar.gz) (MD5: e1a614247b6d6a071f7677365fbf18a4)
 * [gc-8.0.2.tar.gz](https://github.com/bdwgc/bdwgc/releases/download/v8.0.2/gc-8.0.2.tar.gz) (MD5: 0c3e5a2de567a4f199dc07740bbf21d1)
 * [gc-8.0.4.tar.gz](https://github.com/bdwgc/bdwgc/releases/download/v8.0.4/gc-8.0.4.tar.gz) (MD5: 67a5093e2f9f381bd550aa891d00b54b)
@@ -89,13 +92,15 @@
 * [gc-8.0.10.tar.gz](https://github.com/bdwgc/bdwgc/releases/download/v8.0.10/gc-8.0.10.tar.gz) (MD5: 0aa321694a559db4e9bb4b5cff75493a)
 * [gc-8.0.12.tar.gz](https://github.com/bdwgc/bdwgc/releases/download/v8.0.12/gc-8.0.12.tar.gz) (MD5: d9aad34402106ac31d9acdc7da139a37)
 * [gc-8.0.14.tar.gz](https://github.com/bdwgc/bdwgc/releases/download/v8.0.14/gc-8.0.14.tar.gz) (MD5: 22721960fc4a6ed7fa39bd6d4985ee40)
-* [gc-8.0.16.tar.gz](https://github.com/bdwgc/bdwgc/releases/download/v8.0.16/gc-8.0.16.tar.gz) (MD5: 4b974555e9cefbef6a130aaa7902ab36) - latest legacy v8.0.x release
+* [gc-8.0.16.tar.gz](https://github.com/bdwgc/bdwgc/releases/download/v8.0.16/gc-8.0.16.tar.gz) (MD5: 4b974555e9cefbef6a130aaa7902ab36)
+* [gc-8.0.18.tar.gz](https://github.com/bdwgc/bdwgc/releases/download/v8.0.18/gc-8.0.18.tar.gz) (MD5: cffd99fb98041711a12c47816422d552) - latest legacy v8.0.x release
 * [gc-8.2.0.tar.gz](https://github.com/bdwgc/bdwgc/releases/download/v8.2.0/gc-8.2.0.tar.gz) (MD5: c3c04af9c1e4209e315eee50efe7b320)
 * [gc-8.2.2.tar.gz](https://github.com/bdwgc/bdwgc/releases/download/v8.2.2/gc-8.2.2.tar.gz) (MD5: 787177b1b15aa19ffa0d61d8f508b69d)
 * [gc-8.2.4.tar.gz](https://github.com/bdwgc/bdwgc/releases/download/v8.2.4/gc-8.2.4.tar.gz) (MD5: 8901a6ed29ac35842420054772ea3441)
 * [gc-8.2.6.tar.gz](https://github.com/bdwgc/bdwgc/releases/download/v8.2.6/gc-8.2.6.tar.gz) (MD5: fc5351214bc2e854070ee3319181a467)
 * [gc-8.2.8.tar.gz](https://github.com/bdwgc/bdwgc/releases/download/v8.2.8/gc-8.2.8.tar.gz) (MD5: ad7298be1a300fc0ce75196718036c61)
-* [gc-8.2.10.tar.gz](https://github.com/bdwgc/bdwgc/releases/download/v8.2.10/gc-8.2.10.tar.gz) (MD5: 55cbbc3a1097ed430c846ae6c43e84c5) - **latest stable** release
+* [gc-8.2.10.tar.gz](https://github.com/bdwgc/bdwgc/releases/download/v8.2.10/gc-8.2.10.tar.gz) (MD5: 55cbbc3a1097ed430c846ae6c43e84c5)
+* [gc-8.2.12.tar.gz](https://github.com/bdwgc/bdwgc/releases/download/v8.2.12/gc-8.2.12.tar.gz) (MD5: 5e7c74f8bd57f64d3f86673ff3c17230) - **latest stable** release
 
 Legend:
 * stable release - the one recommended for **use by default**
