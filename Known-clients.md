@@ -89,6 +89,7 @@ A list of known users of some variant of this collector:
 * [oo2c](https://github.com/Spirit-of-Oberon/oo2c) - Optimizing Oberon-2 Compiler
 * [OpenModelica](https://github.com/OpenModelica) - an open-source Modelica-based modeling and simulation environment
 * [OpenXM](https://github.com/openxm-org/OpenXM) - Open message eXchange for Mathematics (an infrastructure for mathematical communication)
+* [prota](https://github.com/wrs/prota) - an implementation of NewtonScript
 * [p4c](https://github.com/p4lang/p4c) - P4 language reference compiler
 * [pclu](https://github.com/nbuwe/pclu) - the portable CLU compiler
 * [PluotSorbet](https://github.com/mozilla/pluotsorbet) - a J2ME-compatible virtual machine written in JavaScript
@@ -124,6 +125,7 @@ A list of known users of some variant of this collector:
 * [V-lang](https://github.com/vlang/v) - Simple, fast, safe, compiled language for developing maintainable software
 * [Vesta](http://www.vestasys.org/) configuration management system
 * [Visual Prolog 6](http://www.visual-prolog.com/)
+* [v_nom](https://github.com/OS2World/SYSTEM-SOM-NOM) - Netlabs Object Model for Voyager desktop
 * [W3m](http://w3m.sourceforge.net/) - a text-based web browser
 * [WALRUS](https://github.com/Samsung/walrus) - WebAssembly lightweight runtime
 * [window-maker](https://github.com/window-maker/wmaker) - GNU window manager for the X Window System
