@@ -22,9 +22,9 @@ A list of known users of some variant of this collector:
 * [Crystal](https://crystal-lang.org), a general-purpose object-oriented programming language
 * [culibs](https://github.com/paurkedal/culibs) - Garbage Collected C Libraries (a set of libraries of basic and special-purpose types and functions)
 * [cyclone](https://github.com/mingodad/cyclone) - Cyclone language compiler
-* [D](https://dlang.org) (Dlang), an object-oriented imperative multi-paradigm system programming language
+* [D](https://dlang.org) (Dlang) - an object-oriented imperative multi-paradigm system programming language
 * [Delphi API unit for Boehm GC](http://cc.embarcadero.com/Item/21646)
-* [DotGNU Portable.NET project](http://www.gnu.org/projects/dotgnu/), another open source .NET implementation'
+* [DotGNU Portable.NET project](http://www.gnu.org/projects/dotgnu/) - another open-source .NET implementation (pnet)
 * [Eclipse Common Lisp](https://github.com/blakemcbride/eclipse-lisp) - Elwood Corporation's Lisp system, C library, and translator
 * [ELinks](http://elinks.cz) - a full-featured text WWW browser
 * [elite-lang](https://github.com/elite-lang/EliteOld) - a Script-oriented compiler
