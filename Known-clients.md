@@ -25,6 +25,7 @@ A list of known users of some variant of this collector:
 * [D](https://dlang.org) (Dlang) - an object-oriented imperative multi-paradigm system programming language
 * [Delphi Boehm GC](https://github.com/chuacw/Delphi-Boehm-GC) - Delphi bindings (unit) for Boehm GC
 * [DotGNU Portable.NET project](http://www.gnu.org/projects/dotgnu/) - another open-source .NET implementation (pnet)
+* [dovecot](https://github.com/Distrotech/dovecot) - the secure IMAP server
 * [Eclipse Common Lisp](https://github.com/blakemcbride/eclipse-lisp) - Elwood Corporation's Lisp system, C library, and translator
 * [ELinks](http://elinks.cz) - a full-featured text WWW browser
 * [elite-lang](https://github.com/elite-lang/EliteOld) - a Script-oriented compiler
@@ -40,9 +41,11 @@ A list of known users of some variant of this collector:
 * [gcstr](https://github.com/xyproto/gcstr) - safe garbage-collected strings for C inspired by Go
 * [GNU Objective C runtime](http://gcc.gnu.org/onlinedocs/gcc/Objective-C.html)
 * [Gobo Eiffel](https://github.com/gobo-eiffel/gobo) - portable Eiffel tools and libraries
+* [gotopp](https://github.com/Sidoine/gotopp) - a compiler for GOTO++ language
 * [Guile](https://www.gnu.org/software/guile/) - an implementation of the Scheme programming language
 * [Gwydion Dylan](https://github.com/dylan-hackers/gwydion) - compiler for Dylan targeting C
 * [Harmonia Project](http://www.cs.berkeley.edu/~harmonia/harmonia/index.html) by Berkeley
+* [Harpoon](https://github.com/cscott/Harpoon) - the FLEX Java compiler infrastructure
 * [hs-boehmgc](https://github.com/MateVM/hs-boehmgc) - Haskell bindings for Boehm GC
 * [immer](https://github.com/arximboldi/immer) - Postmodern immutable and persistent data structures for C++
 * [Inkscape](https://inkscape.org/) - a free and open-source vector graphics editor
@@ -52,6 +55,7 @@ A list of known users of some variant of this collector:
 * [jank](https://jank-lang.org) - a Clojure dialect hosted on LLVM with native C++ interop
 * [Jato VM](https://github.com/jatovm/jato) - Java VM implementation with JIT for x86
 * [JCGO](https://github.com/ivmai/jcgo) - Java source to C code translator
+* [joy](https://github.com/booniepepper/joy) - Joy programming language
 * [Kaya language](https://kayalang.org/download/compiling/)
 * [Kiesel](https://codeberg.org/kiesel-js/kiesel) - a small well-rounded JavaScript engine written in Zig
 * [Liberty Eiffel](https://github.com/gitGNU/gnu_liberty-eiffel) - the GNU compiler for the Eiffel programming language, a continuation of SmartEiffel
@@ -84,12 +88,14 @@ A list of known users of some variant of this collector:
 * [nottinygc](https://github.com/wasilibs/nottinygc) - a higher-performance allocator for TinyGo WASI apps
 * [oo2c](https://github.com/Spirit-of-Oberon/oo2c) - Optimizing Oberon-2 Compiler
 * [OpenModelica](https://github.com/OpenModelica) - an open-source Modelica-based modeling and simulation environment
+* [OpenXM](https://github.com/openxm-org/OpenXM) - Open message eXchange for Mathematics (an infrastructure for mathematical communication)
 * [p4c](https://github.com/p4lang/p4c) - P4 language reference compiler
 * [pclu](https://github.com/nbuwe/pclu) - the portable CLU compiler
 * [PluotSorbet](https://github.com/mozilla/pluotsorbet) - a J2ME-compatible virtual machine written in JavaScript
 * [Poke](http://www.jemarch.net/poke) - an interactive, extensible editor for binary data
 * [PyPy](https://www.pypy.org) - a fast compliant alternative implementation of Python (RPython)
 * [rabs](https://github.com/wrapl/rabs) - a general-purpose imperative build system
+* [racoon-ipsec-tools](https://github.com/rdratlos/racoon-ipsec-tools) - IPsec implementation for Debian originally developed by KAME project
 * [Racket](https://racket-lang.org/) - a general-purpose multi-paradigm programming language based on the Scheme dialect of Lisp
 * [Radium](https://github.com/kmatheussen/radium) - a graphical music editor
 * [rho](https://github.com/rho-devel/rho) - VM for R language
@@ -120,6 +126,8 @@ A list of known users of some variant of this collector:
 * [Visual Prolog 6](http://www.visual-prolog.com/)
 * [W3m](http://w3m.sourceforge.net/) - a text-based web browser
 * [WALRUS](https://github.com/Samsung/walrus) - WebAssembly lightweight runtime
+* [window-maker](https://github.com/window-maker/wmaker) - GNU window manager for the X Window System
 * [X10](https://github.com/x10-lang/x10) - core implementation of X10 programming language
+* [XCL](https://github.com/gnooth/xcl) - a native-code (yet another) implementation of Common Lisp
 * [xic](https://github.com/ralphrecto/xic) - a compiler for the Xi programming language
 * [Zile](http://www.gnu.org/s/zile), [Zile-on-Guile](https://github.com/spk121/zile) - a text editor development kit
