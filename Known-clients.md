@@ -110,7 +110,7 @@ A list of known users of some variant of this collector:
 * [SDCC](https://github.com/swegener/sdcc) - Small Device C Compiler
 * [SEE](https://www.adaptive-enterprises.com.au/~d/software/see/) - a full JavaScript interpreter and runtime library in C
 * [Shed Skin](http://shedskin.github.io) - an experimental Python-to-C++ translator
-* [SigScheme](https://github.com/uim/sigscheme) - an R5RS Scheme interpreter for embedded use (uses [libgcroots](https://github.com/uim/libgcroots) fork)
+* [SigScheme](https://github.com/uim/sigscheme) - an R5RS Scheme interpreter for embedded use
 * [SJS](https://github.com/Samsung/SJS) - a static ahead of time compiler for a subset of JavaScript
 * [STELLA](https://www.isi.edu/isd/LOOM/Stella/) - a Lisp-style symbolic programming language
 * [Stencyl game maker](https://linuxhint.com/stencyl-games-coding-linux)
