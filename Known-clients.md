@@ -92,7 +92,7 @@ A list of known users of some variant of this collector:
 * [OpenXM](https://github.com/openxm-org/OpenXM) - Open message eXchange for Mathematics (an infrastructure for mathematical communication)
 * [prota](https://github.com/wrs/prota) - an implementation of NewtonScript
 * [p4c](https://github.com/p4lang/p4c) - P4 language reference compiler
-* [pclu](https://github.com/nbuwe/pclu) - the portable CLU compiler
+* [pclu](https://github.com/OpenCLU/pclu) - the portable CLU compiler
 * [PluotSorbet](https://github.com/mozilla/pluotsorbet) - a J2ME-compatible virtual machine written in JavaScript
 * [Poke](http://www.jemarch.net/poke) - an interactive, extensible editor for binary data
 * [PyPy](https://www.pypy.org) - a fast compliant alternative implementation of Python (RPython)
