@@ -23,6 +23,7 @@ A list of known users of some variant of this collector:
 * [culibs](https://github.com/paurkedal/culibs) - Garbage Collected C Libraries (a set of libraries of basic and special-purpose types and functions)
 * [cyclone](https://github.com/mingodad/cyclone) - Cyclone language compiler
 * [D](https://dlang.org) (Dlang) - an object-oriented imperative multi-paradigm system programming language
+* [debfoster](https://salsa.debian.org/debian/debfoster) - a wrapper program for apt and dpkg
 * [Delphi Boehm GC](https://github.com/chuacw/Delphi-Boehm-GC) - Delphi bindings (unit) for Boehm GC
 * [DotGNU Portable.NET project](http://www.gnu.org/projects/dotgnu/) - another open-source .NET implementation (pnet)
 * [dovecot](https://github.com/Distrotech/dovecot) - the secure IMAP server
@@ -31,6 +32,7 @@ A list of known users of some variant of this collector:
 * [elite-lang](https://github.com/elite-lang/EliteOld) - a Script-oriented compiler
 * [Embeddable Common Lisp](http://common-lisp.net/project/ecl) (ECL), a programming language, an implementation of Common Lisp
 * [Escargot](https://github.com/Samsung/escargot) - a memory optimized JavaScript engine for mid-range devices
+* [fauhdlc](https://salsa.debian.org/debian/fauhdlc) - an experimental VHDL compiler and interpreter
 * [ferite](https://sourceforge.net/projects/ferite/) - a modern, lightweight, portable, thread-safe scripting engine with a language designed for rapid deployment
 * [Ferret](https://ferret-lang.org) - a free software lisp implementation designed to be used in real time embedded control systems
 * [FLINT](https://www.flintlib.org/) - a C library for doing number theory
@@ -60,6 +62,7 @@ A list of known users of some variant of this collector:
 * [Kiesel](https://codeberg.org/kiesel-js/kiesel) - a small well-rounded JavaScript engine written in Zig
 * [Liberty Eiffel](https://github.com/gitGNU/gnu_liberty-eiffel) - the GNU compiler for the Eiffel programming language, a continuation of SmartEiffel
 * [libhomfly](https://github.com/miguelmarco/libhomfly) - a library to compute the homfly polynomial of a link
+* [libobjc2](https://github.com/gnustep/libobjc2) - GNUstep Objective-C Runtime library intended for use with Clang
 * [libscheme](http://www.cs.indiana.edu/scheme-repository/libscheme-vhll/final.html) by Brent Benson
 * [LilyPond](https://lilypond.org/) - a music engraving program
 * [Liquid War 6](https://www.gnu.org/software/liquidwar6/) - a multiplayer wargame (actually libgc is used by Guile inside)
@@ -90,6 +93,7 @@ A list of known users of some variant of this collector:
 * [oo2c](https://github.com/Spirit-of-Oberon/oo2c) - Optimizing Oberon-2 Compiler
 * [OpenModelica](https://github.com/OpenModelica) - an open-source Modelica-based modeling and simulation environment
 * [OpenXM](https://github.com/openxm-org/OpenXM) - Open message eXchange for Mathematics (an infrastructure for mathematical communication)
+* [Parser 3](https://github.com/artlebedev/parser3) - a simple and convenient object-oriented HTML-embedded scripting language
 * [prota](https://github.com/wrs/prota) - an implementation of NewtonScript
 * [p4c](https://github.com/p4lang/p4c) - P4 language reference compiler
 * [pclu](https://github.com/OpenCLU/pclu) - the portable CLU compiler
@@ -112,6 +116,7 @@ A list of known users of some variant of this collector:
 * [Shed Skin](http://shedskin.github.io) - an experimental Python-to-C++ translator
 * [SigScheme](https://github.com/uim/sigscheme) - an R5RS Scheme interpreter for embedded use
 * [SJS](https://github.com/Samsung/SJS) - a static ahead of time compiler for a subset of JavaScript
+* [stalin](https://github.com/barak/stalin) - a brutally optimizing Scheme compiler
 * [STELLA](https://www.isi.edu/isd/LOOM/Stella/) - a Lisp-style symbolic programming language
 * [Stencyl game maker](https://linuxhint.com/stencyl-games-coding-linux)
 * [STklos Scheme](https://github.com/egallesio/STklos) - a free Scheme system compliant with the languages features defined in R7RS
