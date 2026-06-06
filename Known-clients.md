@@ -66,7 +66,7 @@ A list of known users of some variant of this collector:
 * [libscheme](http://www.cs.indiana.edu/scheme-repository/libscheme-vhll/final.html) by Brent Benson
 * [LilyPond](https://lilypond.org/) - a music engraving program
 * [Liquid War 6](https://www.gnu.org/software/liquidwar6/) - a multiplayer wargame (actually libgc is used by Guile inside)
-* [llgo](https://github.com/goplus/llgo) - a Go compiler based on LLVM to better integrate Go with the C ecosystem
+* [llgo](https://github.com/goplus/llgo) - a Go compiler based on LLVM to better integrate Go with the C ecosystem (with Go bindings to [bdwgc](https://pkg.go.dev/github.com/goplus/lib/c/bdwgc))
 * [lwnode](https://github.com/Samsung/lwnode) - a memory efficient (Lightweight) Node.js implementation
 * [Macaulay2](http://www2.macaulay2.com/Macaulay2/) - a system to support research in algebraic geometry and commutative algebra
 * [MAD-X](https://github.com/MethodicalAcceleratorDesign/MAD-X) - CERN application for designing particle accelerators
