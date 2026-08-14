@@ -108,6 +108,7 @@ A list of known users of some variant of this collector:
 * [rho](https://github.com/rho-devel/rho) - VM for R language
 * [RoboVM](https://github.com/MobiVM/robovm) - ahead of time compiler for JVM bytecode targeting iOS, Mac OSX and Linux (MobiVM)
 * [rock](https://github.com/ooc-lang/rock) - self-hosted ooc language compiler that generates c99
+* [Russell](https://github.com/djdarland/Russell) - Russell language compiler
 * [Sagittarius Scheme](https://github.com/ktakashi/sagittarius-scheme) - a free Scheme implementation supporting R6RS and R7RS specification
 * [sanic](https://github.com/Azer0s/sanic) - a simple and small HTTP framework written in C
 * [Sather](http://www1.icsi.berkeley.edu/~sather/) - an object oriented language designed to be simple, efficient, safe, flexible and non-proprietary
