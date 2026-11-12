@@ -36,6 +36,7 @@ A list of known users of some variant of this collector:
 * [fauhdlc](https://salsa.debian.org/debian/fauhdlc) - an experimental VHDL compiler and interpreter
 * [ferite](https://sourceforge.net/projects/ferite/) - a modern, lightweight, portable, thread-safe scripting engine with a language designed for rapid deployment
 * [Ferret](https://ferret-lang.org) - a free software lisp implementation designed to be used in real time embedded control systems
+* [Filli](https://github.com/wareya/filli) - a small powerful micro scripting language
 * [FLINT](https://www.flintlib.org/) - a C library for doing number theory
 * [Fuzion](https://github.com/tokiwa-software/fuzion) - A language that unifies concepts to improve productivity and to use tools for performance
 * [GAP](https://github.com/gap-system/gap) - a system for computational discrete algebra
