@@ -4,6 +4,7 @@ A list of known users of some variant of this collector:
 * [Algol-68RS](https://github.com/coolbikerdad/Algol-68RS-Source/) - the RSRE Algol-68RS compiler
 * [Anydream il2cpp](https://github.com/anydream/il2cpp) - a MSIL/C# to C++ converter (not related to Unity)
 * [Asymptote](http://asymptote.sf.net/) - LaTeX-compatible vector graphics language
+* [Atom](https://github.com/Shmellyorc/Atom) - a fast, lightweight, general-purpose programming language with dynamic typing, strict runtime checks
 * [autogen](https://www.gnu.org/software/autogen/) - a tool to simplify the creation and maintenance of programs with large amounts of repetitious text
 * [bdwgc-d](https://github.com/bdwgc/bdwgc-d) - the D programming language bindings to libgc (more dated work: [libgc-d](https://github.com/lycus/libgc-d))
 * [bdwgc-rust](https://github.com/bdwgc/bdwgc-rust) - Rust binding to bdwgc (also known as bdwgc-alloc, more dated works: [rust libgc](https://github.com/softdevteam/libgc), [playXE boehm-rs](https://github.com/playXE/boehm-rs), [boehm_gc for Rust](https://github.com/swgillespie/boehm_gc_allocator), [huonw boehm-rs](https://github.com/huonw/boehm-rs), [rust Boehm](https://github.com/Inspiravetion/Boehm), [bdwgc-sys](https://gitlab.com/0jcrespo1996/bdwgc-sys))
